@@ -1,5 +1,3 @@
-#summary Introduktion av Axel
-
 # Axel 
 
 Axel Oxenstierna grundade Postverket 1636 samt delade in Sverige i Länsdelar och lade grunden till dagens svenska statsapparat och ämbetsverk.
@@ -21,6 +19,6 @@ proprietära ESB-lösningar med SHS-nätverket, samt en kommunikations-länk mel
 # Kom igång
 
 För att snabbt komma igång rekommenderas att:
- 1. Gå till AxelInstallation och köra.
- 1. Läsa ArkitekturAxel om man vill veta vad som hände.
- 1. Läsa lite i [DriftAxel driftinstruktionerna] för att hitta loggarna o.dyl.
+ 1. Gå till [[AxelInstallation]] och köra.
+ 1. Läsa [[ArkitekturAxel]] om man vill veta vad som hände.
+ 1. Läsa lite i [[driftinstruktionerna|DriftAxel]] för att hitta loggarna o.dyl.
