@@ -1,6 +1,6 @@
 #summary Introduktion av Axel
 
-= Axel = 
+# Axel 
 
 Axel Oxenstierna grundade Postverket 1636 samt delade in Sverige i Länsdelar och lade grunden till dagens svenska statsapparat och ämbetsverk.
 Det passar därför bra att vi nästan 400 år senare hjälper stat, kommun och landsting att skicka dokument elektroniskt sinsemellan.
@@ -8,7 +8,7 @@ Det passar därför bra att vi nästan 400 år senare hjälper stat, kommun och 
 För mer information se http://sv.wikipedia.org/wiki/Postverket
 
 
-= Projektet =
+# Projektet
 
  * Innehåller en samling kompontenter för att möjliggöra integration med SHS och RIV
  * Implementerar en SHS-server med hjälp av dessa komponenter
@@ -18,7 +18,7 @@ Således kan Axel användas både som en självständig SHS-nod, "verktygslåda"
 proprietära ESB-lösningar med SHS-nätverket, samt en kommunikations-länk mellan RIV- och SHS-nätverken.
 (D.v.s mellan myndigheter och vården)
 
-= Kom igång =
+# Kom igång
 
 För att snabbt komma igång rekommenderas att:
  1. Gå till AxelInstallation och köra.
