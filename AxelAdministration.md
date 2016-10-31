@@ -1,21 +1,21 @@
-#summary WebConsole
 
-= Web Console =
+
+# Web Console
 
 Via Axels webb-baserade adminstrationsgränssnittet kan man bl.a: 
 
-  * [ShsMessageAdministration Lista och söka] SHS-meddelanden, 
-  * [ShsServiceAdministration Administrera SHS-tjänster] (med adresser, produkter, överenskommelser) servern ska hantera.
-  * [RivShsServiceAdministration Administrera vilka RIV-tjänster] som ska mappas till vilken SHS-tjänst.
+  * [[ShsMessageAdministration Lista och söka]] SHS-meddelanden, 
+  * [[ShsServiceAdministration Administrera SHS-tjänster]] (med adresser, produkter, överenskommelser) servern ska hantera.
+  * [[RivShsServiceAdministration Administrera vilka RIV-tjänster]] som ska mappas till vilken SHS-tjänst.
 
 I HawtIO-konsollen kan man också:
   * Se loggar
   * Övervaka hälsa och performance över integrationsmodulerna.
 
 
-Se [AxelKonfiguration#Http_Endpoints konfigurationsbeskrivningen] för att se hur man når dessa administrationsgränssnitt (kallade !WebConsole).
+Se [[AxelKonfiguration#Http_Endpoints konfigurationsbeskrivningen]] för att se hur man når dessa administrationsgränssnitt (kallade !WebConsole).
 
-== SHS ==
+## SHS
 
 Här sätter man upp ramarna för en tjänst och kommunikationslänk, dvs lägger upp HTTP-endpoint i SHS-katalogen för en vissa tjänst, produktfiler (tjänster) samt överenskommelser mellan organisationer för dessa tjänster.
 
@@ -29,14 +29,14 @@ Det man inte kan göra via webgränssnittet är:
    * utveckla en synkron "plugin" och konfigurera in den i servern, eller 
    * använda en asynkron SHS-klient att hämta och lämna meddelanden av de SHS-tjänstetyper som konfigureras i detta administrationsgränssnitt.
 
-== RIV/SHS ==
+## RIV/SHS
 
 Här kan man konfigurera vilka RIV-tjänster denna komponents RIV-endpoint ska översätta till SHS-protokollet och i så fall vilken SHS-tjänst, innan den skickar vidare anropet till SHS-brokern.
 
 Denna tjänst tar även hand om att översätta valda (inkommande) SHS-tjänsteanrop till RIV-protokollet och anropa den konfigurerade RIV-endpointen, denna måste i så fall anges mappningstabellen.
 
-== HawtIO ==
+## HawtIO
 
 Här kan man på lite lägre nivå studera Java-maskinens status, minne, trådar och alla installerade komponenter.
 
-Se vidare [AxelOvervakning Övervakningsbeskrivningen] för mer information.
+Se vidare [[AxelOvervakning Övervakningsbeskrivningen]] för mer information.

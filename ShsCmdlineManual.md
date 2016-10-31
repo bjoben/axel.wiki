@@ -1,14 +1,14 @@
-#summary Hur man använder Axels SHS kommandoradsklient
+
 
 <wiki:toc max_depth="2" />
 
-= Introduktion =
+# Introduktion
 
-[ShsImplementationsVy#shs-cmdline shs-cmdline] är en komponent som ingår i Axels SHS och kan laddas ner och användas separat för integration med en SHS-server. Den använder det specificerade SHS-protokollet, så den ska kunna användas mot olika implementationer av SHS-servrar.
+[[ShsImplementationsVy#shs-cmdline shs-cmdline]] är en komponent som ingår i Axels SHS och kan laddas ner och användas separat för integration med en SHS-server. Den använder det specificerade SHS-protokollet, så den ska kunna användas mot olika implementationer av SHS-servrar.
 
 Den byggs med, och paketeras, med namnet _shs-cmdline-{version}.tar.gz_ men paketeras också med i Karaf-versionen av Axel.
 
-= Konfiguration =
+# Konfiguration
 
 Filstrukturen när man packar upp den fristående zip-filen blir:
 
@@ -23,15 +23,15 @@ shs-cmdline-1.0-SNAPSHOT/
 
 Med motsvarande struktur i Karaf-paketeringen.
 
-Klienten konfigureras med property-filer i etc-katalogen och beskrivs närmare [AxelKonfiguration#shs-cmdline.properties här]
+Klienten konfigureras med property-filer i etc-katalogen och beskrivs närmare [[AxelKonfiguration#shs-cmdline.properties här]]
 
-= Användning =
+# Användning
 
 Scriptet _bin/shs_ startar klienten som ligger i _lib/bin/shs-cmdline.jar_ och tar som argument ett _kommando_ och några _kommando argument_ beroende på kommando:
 
 {{{
 bash$ bin/shs
-Usage: shs [options] [command] [command options]
+Usage: shs [[options]] [[command]] [[command options]]
   Options:
     -F, --configFile
        URI to custom property file. I.e. 'file:my.properties'
@@ -49,7 +49,7 @@ De kommandon som finns är:
 || request || Skickar en synkron förfrågan till en SHS-server och skriver resultatet till en fil ||
 || fetch || Hämtar asynkrona meddelanden från SHS-servern och skriver ner dem till fil||
 
-== send ==
+## send
 
 Exempel på att skicka ett meddelande till den lokala SHS-servern med orgnr 0000000000:
 {{{
@@ -64,7 +64,7 @@ Alla kommando-argument får man fram om man skriver:
 {{{
 bash$ bin/shs --help send 
 Sends an asynchronous message to an SHS Server
-Usage: send [options]
+Usage: send [[options]]
   Options:
         --comment
        Content comment
@@ -99,10 +99,10 @@ Usage: send [options]
        Product (UUID)
        Default: 00000000-0000-0000-0000-000000000000
     -q, --sequenceType
-       Options: [EVENT, REQUEST, REPLY, ADM]
+       Options: [[EVENT, REQUEST, REPLY, ADM]]
        Default: REQUEST
         --status
-       Options: [TEST, PRODUCTION]
+       Options: [[TEST, PRODUCTION]]
        Default: PRODUCTION
     -s, --subject
        Subject of message
@@ -116,7 +116,7 @@ bash$
 
 }}}
 
-== request ==
+## request
 
 Exempel på att skicka en "ping"-förfrågan till den oss själv med orgnr 0000000000:
 {{{
@@ -130,7 +130,7 @@ Alla kommando-argument får man fram om man skriver:
 {{{
 bash$ bin/shs --help request
 Sends a synchronous request to an SHS Server and  writes the response to a file
-Usage: request [options]
+Usage: request [[options]]
   Options:
         --comment
        Content comment
@@ -167,10 +167,10 @@ Usage: request [options]
        Product (UUID)
        Default: 00000000-0000-0000-0000-000000000000
     -q, --sequenceType
-       Options: [EVENT, REQUEST, REPLY, ADM]
+       Options: [[EVENT, REQUEST, REPLY, ADM]]
        Default: REQUEST
         --status
-       Options: [TEST, PRODUCTION]
+       Options: [[TEST, PRODUCTION]]
        Default: PRODUCTION
     -s, --subject
        Subject of message
@@ -182,7 +182,7 @@ Usage: request [options]
 bash$
 }}}
 
-== fetch ==
+## fetch
 
 Med fetch-kommandot listar man tillgängliga meddelanden, samt hämtar dessa från SHS-servern.
 
@@ -224,7 +224,7 @@ Alla kommando-argument får man fram om man skriver:
 {{{
 bash$ bin/shs --help fetch
 Fetches a list of available messages from an SHS Server
-Usage: fetch [options]
+Usage: fetch [[options]]
   Options:
         --corrId
        Correlation Id (Defaults to TxId of a new message)
@@ -252,7 +252,7 @@ Usage: fetch [options]
        Default: false
     -p, --productTypes
        The product types to fetch
-       Default: []
+       Default: [[]]
     -s, --retrieveSingleFile
        If omitted all matching available files will be fetched
        Default: false

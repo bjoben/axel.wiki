@@ -1,13 +1,13 @@
-#summary Installation intro
 
-== Innehåll ==
+
+## Innehåll
 <wiki:toc max_depth="2" />
 
 Det finns för närvarande ingen officiell release av Inera Axel, så man måste hämta ut källkoden och bygga releasen själv!
 
-== Förberedelser ==
+## Förberedelser
 
-Bestäm först den övergripande [AxelDeployment deploymentkonfigurationen].
+Bestäm först den övergripande [[AxelDeployment deploymentkonfigurationen]].
 Sedan behövs följande förberedas:
 
 === Programvaror ===
@@ -31,14 +31,14 @@ Observera att vi bara testat med dessa varianter. Självklart borde det fungera 
 === SHS ===
 
 För SHS-kommunikation krävs även:
- * En serverlegitimation (SSL-certifikat) utfärdat av [https://eid.steria.se/Bestallning/ Steria]
+ * En serverlegitimation (SSL-certifikat) utfärdat av [[https://eid.steria.se/Bestallning/ Steria]]
  * Uppläggning i den nationella SHS LDAP-katalogen.
 
 === RIV ===
-För RIV/SHS-kommunikation krävs ett annat certifikat ([http://www.inera.se/TJANSTER--PROJEKT/SITHS/ SITHS]) för att kommunicera med aktuell RIV-endpoint.
+För RIV/SHS-kommunikation krävs ett annat certifikat ([[http://www.inera.se/TJANSTER--PROJEKT/SITHS/ SITHS]]) för att kommunicera med aktuell RIV-endpoint.
 
 
-== Källkod ==
+## Källkod
 Om man vill bygga Axel själv, eller inte har tillgång till de färdigbyggda paketeringarna,
 är det fritt fram att hämta källkoden från Git-repot:
 
@@ -64,20 +64,20 @@ Förutom att alla komponenter nu finns i det lokala maven-repot så är några f
     * inera-axel/platforms/war/distribution-war/target/axel-war-1.0-SNAPSHOT.tar.gz
 
 
-== Installera ==
+## Installera
 
 *Obs*, i dagsläget rekommenderas den Karaf-baserade distributionen då det är den som är mest vältestad.
 
   * Apache Karaf
-    * Se beskrivning för [AxelKarafManual Axel i Apache Karaf] eller
-    * Använd den färdiga [AxelKarafManual#Karaf-baserad_Axel-distribution Karaf-baserade distributionen]
+    * Se beskrivning för [[AxelKarafManual Axel i Apache Karaf]] eller
+    * Använd den färdiga [[AxelKarafManual#Karaf-baserad_Axel-distribution Karaf-baserade distributionen]]
   * Apache Tomcat
-     * Att köra [AxelTomcat Axel i Apache Tomcat]
+     * Att köra [[AxelTomcat Axel i Apache Tomcat]]
 
-== Konfigurera ==
+## Konfigurera
 
-Konfigurering av servern skiljer sig naturligtvis åt beroende på container, vilken [AxelDeployment deploymentkonfiguration] och vilka komponenter man använder men konfigurationsparametrar beskrivs generellt i detta [AxelKonfiguration dokument].
+Konfigurering av servern skiljer sig naturligtvis åt beroende på container, vilken [[AxelDeployment deploymentkonfiguration]] och vilka komponenter man använder men konfigurationsparametrar beskrivs generellt i detta [[AxelKonfiguration dokument]].
 
 Beskrivning av konfiguration för:
-  * [AxelKarafManual#Konfigurera Karaf]
-  * [AxelTomcat#Konfigurera Tomcat]
+  * [[AxelKarafManual#Konfigurera Karaf]]
+  * [[AxelTomcat#Konfigurera Tomcat]]

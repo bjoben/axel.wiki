@@ -1,4 +1,4 @@
-#summary Verifiera om en installation är komplett och fungerar.
+
 
 Det säkraste sättet att kontrollera att en ny eller uppdaterad installation fungerar är att göra ett par olika anrop från tjänsteplattformen till utvalda SHS-tjänster och tvärtom.
 

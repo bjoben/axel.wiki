@@ -1,13 +1,13 @@
-#summary Backupinstruktioner
 
-= Backup =
-== Systemkonfigurationsfiler ==
+
+# Backup
+## Systemkonfigurationsfiler
 Systemkonfigurationsfilerna bör hållas uppdaterade och backupade i ett provisioneringssystem såsom Puppet eller liknande. 
 
-Detta gäller även den lilla konfiguration av mappningsinformation som kan/måste [RivShsServiceAdministration#Statisk_konfiguration_i_Tomcat anpassas för SHS/RIV-konverteringen i en Tomcat-installation].  
+Detta gäller även den lilla konfiguration av mappningsinformation som kan/måste [[RivShsServiceAdministration#Statisk_konfiguration_i_Tomcat anpassas för SHS/RIV-konverteringen i en Tomcat-installation]].  
 
 
-== Databaser ==
+## Databaser
 
 === MongoDB ===
 Axels databaser i MongoDB är av tre typer som har olika behov av backup:
@@ -23,5 +23,5 @@ Den nationella LDAP-katalogen hanteras av annan part och den, eventuella, lokala
 
 Läs mer under:
 
-  * [https://code.google.com/p/inera-axel/wiki/ShsImplementationsVy#Databaser SHS Databaser]
-  * [https://code.google.com/p/inera-axel/wiki/RivShsImplementationsVy#Databaser RIV/SHS Databas]
+  * [[https://code.google.com/p/inera-axel/wiki/ShsImplementationsVy#Databaser SHS Databaser]]
+  * [[https://code.google.com/p/inera-axel/wiki/RivShsImplementationsVy#Databaser RIV/SHS Databas]]

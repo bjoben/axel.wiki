@@ -1,10 +1,10 @@
-#summary Arkitekturella krav för RIV/SHS-konvertering
 
-== Övergripande arkitekturella krav ==
 
-Övergripande krav på implementationen specificeras i [AxelArkitekturellaKrav detta dokument].
+## Övergripande arkitekturella krav
 
-== RIV/SHS ==
+Övergripande krav på implementationen specificeras i [[AxelArkitekturellaKrav detta dokument]].
+
+## RIV/SHS
 
   * Denna modul konverterar SOAP/RIV-anrop på en HTTP-endpoint till SHS 1.2-anrop via en mappningstabell där en RIV-tjänst motsvarar en SHS-produkt.
 

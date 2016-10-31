@@ -1,16 +1,16 @@
-#summary Integrationsutveckling med Axel SHS Camel
+
 
 <wiki:toc max_depth="3" />
 
-= Introduktion =
+# Introduktion
 
-[ShsImplementationsVy#shs-camel shs-camel] finns till för att göra asynkrona SHS-integrationer och _[ShsImplementationsVy#shs-router pluginer]_ som svarar på synkrona SHS-anrop lite enklare m.h.a. Camel.
+[[ShsImplementationsVy#shs-camel shs-camel]] finns till för att göra asynkrona SHS-integrationer och _[[ShsImplementationsVy#shs-router pluginer]]_ som svarar på synkrona SHS-anrop lite enklare m.h.a. Camel.
 
-Dessa konverterare och protokolladaptrar bygger vidare på [ShsImplementationsVy#shs-protocol shs-protocol]-klasserna.
+Dessa konverterare och protokolladaptrar bygger vidare på [[ShsImplementationsVy#shs-protocol shs-protocol]]-klasserna.
 
 *Obs* Denna version beskriver en tidig version som inte riktigt motsvarar det som är planerat, men beskriver hur en camel-integration/plugin med Axels SHS Camel komponent fungerar med v1.0.0.
 
-= Maven =
+# Maven
 
 För att använda dessa komponenter behövs:
 
@@ -28,11 +28,11 @@ För att använda dessa komponenter behövs:
 </dependency>
 }}}
 
-= Javadoc =
+# Javadoc
 
-Javadocen till denna komponent hittas [http://wiki.inera-axel.googlecode.com/git/javadoc/shs-camel/index.html här]
+Javadocen till denna komponent hittas [[http://wiki.inera-axel.googlecode.com/git/javadoc/shs-camel/index.html här]]
 
-= Processorer =
+# Processorer
 
 I huvudsak finns i dagsläget dessa klasser som kan användas i ett camel context:
 
@@ -40,43 +40,43 @@ I huvudsak finns i dagsläget dessa klasser som kan användas i ett camel contex
 || !DefaultCamelToShsMessageProcessor || Konverterar från ett camel-exchange till ett SHS-meddelande ||
 || !DefaultShsMessageToCamelProcessor || Konverterar från ett SHS-meddelande till ett camel-exchange ||
 || !ShsMessageToDataParListProcessor || Konverterar från ett SHS-meddelande till ett camel-exchange ||
-|| !ShsMessageTypeConverter || En [https://camel.apache.org/type-converter.html camel-typeconverter] som konverterar ett [ShsImplementationsVy#shs-protocol  ShsMessage]-objekt till/från strömmar, filer, byte arrays||
-|| !XmlConverter || En camel-typeconverter som konverterar ett SHS [ShsImplementationsVy#shs-protocol XML]-objekt till/från strömmar, filer, byte arrays||
+|| !ShsMessageTypeConverter || En [[https://camel.apache.org/type-converter.html camel-typeconverter]] som konverterar ett [[ShsImplementationsVy#shs-protocol  ShsMessage]]-objekt till/från strömmar, filer, byte arrays||
+|| !XmlConverter || En camel-typeconverter som konverterar ett SHS [[ShsImplementationsVy#shs-protocol XML]]-objekt till/från strömmar, filer, byte arrays||
 
-= Headers = 
+# Headers # 
 
 Javaklassen _se.inera.axel.shs.processor.ShsHeaders_ innehåller header-konstanter som kan användas
 för att specificera värden som Camel-headers som kommer att sättas i SHS-meddelandets _label_ och _dataparter_:
 {{{
-	public static final String FROM = "ShsLabelFrom";
-	public static final String TO = "ShsLabelTo";
-	public static final String PRODUCT_ID = "ShsLabelProductId";
-	public static final String PRODUCT = "ShsLabelProduct";
-	public static final String AGREEMENT = "ShsLabelAgreement";
-	public static final String AGREEMENT_ID = "ShsLabelAgreementId";
-	public static final String SUBJECT = "ShsLabelSubject";
-	public static final String ORIGINATOR = "ShsLabelOriginator";
-	public static final String ENDRECIPIENT = "ShsLabelEndRecipient";
-	public static final String TXID = "ShsLabelTxId";
-	public static final String CORRID = "ShsLabelCorrId";
-	public static final String SEQUENCETYPE = "ShsLabelSequenceType";
-	public static final String STATUS = "ShsLabelStatus";
-	public static final String DATETIME = "ShsLabelDateTime";
-	public static final String TRANSFERTYPE = "ShsLabelTransferType";
-	public static final String MESSAGETYPE = "ShsLabelMessageType";
-	public static final String CONTENT_ID = "ShsLabelContentId";
-	public static final String CONTENT_COMMENT = "ShsLabelContentComment";
-	public static final String META = "ShsLabelMeta";
+	public static final String FROM # "ShsLabelFrom";
+	public static final String TO # "ShsLabelTo";
+	public static final String PRODUCT_ID # "ShsLabelProductId";
+	public static final String PRODUCT # "ShsLabelProduct";
+	public static final String AGREEMENT # "ShsLabelAgreement";
+	public static final String AGREEMENT_ID # "ShsLabelAgreementId";
+	public static final String SUBJECT # "ShsLabelSubject";
+	public static final String ORIGINATOR # "ShsLabelOriginator";
+	public static final String ENDRECIPIENT # "ShsLabelEndRecipient";
+	public static final String TXID # "ShsLabelTxId";
+	public static final String CORRID # "ShsLabelCorrId";
+	public static final String SEQUENCETYPE # "ShsLabelSequenceType";
+	public static final String STATUS # "ShsLabelStatus";
+	public static final String DATETIME # "ShsLabelDateTime";
+	public static final String TRANSFERTYPE # "ShsLabelTransferType";
+	public static final String MESSAGETYPE # "ShsLabelMessageType";
+	public static final String CONTENT_ID # "ShsLabelContentId";
+	public static final String CONTENT_COMMENT # "ShsLabelContentComment";
+	public static final String META # "ShsLabelMeta";
 
-	public static final String DATAPART_TYPE = "ShsDataPartType";
-	public static final String DATAPART_CONTENTTYPE = "ShsDataPartContentType";
-	public static final String DATAPART_FILENAME = "ShsDataPartFileName";
-	public static final String DATAPART_CONTENTLENGTH = "ShsDataPartContentLength";
-	public static final String DATAPART_TRANSFERENCODING = "ShsDataPartTransferEncoding";
+	public static final String DATAPART_TYPE # "ShsDataPartType";
+	public static final String DATAPART_CONTENTTYPE # "ShsDataPartContentType";
+	public static final String DATAPART_FILENAME # "ShsDataPartFileName";
+	public static final String DATAPART_CONTENTLENGTH # "ShsDataPartContentLength";
+	public static final String DATAPART_TRANSFERENCODING # "ShsDataPartTransferEncoding";
 
 }}}
 
-= Exempel = 
+# Exempel # 
 
 === Asynkront flöde: fil till shs ===
 
@@ -89,9 +89,9 @@ public class ExampleRouteBuilder extends RouteBuilder {
     @Override
     public void configure() throws Exception {
 
-        Namespaces riv = new Namespaces("riv", "urn:riv:itintegration:registry:1");
-        Namespaces addressing = new Namespaces("add", "http://www.w3.org/2005/08/addressing");
-        Namespaces soapenv = new Namespaces("soapenv", "http://schemas.xmlsoap.org/soap/envelope/");
+        Namespaces riv # new Namespaces("riv", "urn:riv:itintegration:registry:1");
+        Namespaces addressing # new Namespaces("add", "http://www.w3.org/2005/08/addressing");
+        Namespaces soapenv # new Namespaces("soapenv", "http://schemas.xmlsoap.org/soap/envelope/");
 
         from("file:///data/intyg/in")
         .setHeader(ShsHeaders.TO).xpath("//riv:LogicalAddress", String.class, riv)
@@ -157,6 +157,6 @@ Ett exempel på en synkron adapter som tar emot ett SHS-meddelande på en camel-
 </blueprint>
 }}}
 
-Just denna Blueprint XML-snutt kan läggas i en egen fil i [AxelKarafManual#Konfigurera deploy-katalog], eller läggas in i en annan OSGi-bundle tillsammans med annan logik.
+Just denna Blueprint XML-snutt kan läggas i en egen fil i [[AxelKarafManual#Konfigurera deploy-katalog]], eller läggas in i en annan OSGi-bundle tillsammans med annan logik.
 
-För att köra denna plugin i Apache Tomcat måste den anpassas till Spring-xml och sedan läggas in i [AxelTomcat#Konfigurera SHS-brokerns deploy-katalog] eller läggas in i en annan WAR-fil som innehåller annan logik.
+För att köra denna plugin i Apache Tomcat måste den anpassas till Spring-xml och sedan läggas in i [[AxelTomcat#Konfigurera SHS-brokerns deploy-katalog]] eller läggas in i en annan WAR-fil som innehåller annan logik.

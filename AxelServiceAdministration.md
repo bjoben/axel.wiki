@@ -1,13 +1,13 @@
-#summary Tjänsteadminstration
 
-= Tjänsteadministration =
+
+# Tjänsteadministration
 
 Via det web-baserade adminstrationsgränssnittet kan man bl.a. administrera: 
 
   * vilka SHS-tjänster (med adresser, produkter, överenskommelser) servern ska hantera.
   * vilka RIV-tjänster som ska mappas till vilken SHS-tjänst.
 
-== SHS ==
+## SHS
 
 Här sätter man upp ramarna för en tjänst och kommunikationslänk, dvs lägger upp HTTP-endpoint i SHS-katalogen för en vissa tjänst, produktfiler (tjänster) samt överenskommelser mellan organisationer för dessa tjänster.
 
@@ -18,7 +18,7 @@ Det man inte kan göra via webgränssnittet är:
    * utveckla en synkron "plugin" och konfigurera in den i servern, eller 
    * använda en asynkron SHS-klient att hämta och lämna meddelanden av de SHS-tjänstetyper som konfigureras i detta administrationsgränssnitt.
 
-== RIV/SHS ==
+## RIV/SHS
 
 Här kan man konfigurera vilka RIV-tjänster denna komponents RIV-endpoint ska översätta till SHS-protokollet och i så fall vilken SHS-tjänst, innan den skickar vidare anropet till SHS-brokern.
 

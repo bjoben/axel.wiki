@@ -1,35 +1,35 @@
-= Axel i Apache Tomcat = 
+# Axel i Apache Tomcat # 
 
-== Förberedelser ==
+## Förberedelser
 
 Se under rubriken Förbedelser i AxelInstallation.
 
-== Manuell installation: ==
+## Manuell installation:
 
  # Följ instruktionerna för Apache Tomcat för att få igång en Tomcat-instans.
- # Extrahera axel-war-{{{[version]}}}.tar.gz
- # Deploya de önskade war filerna från den extraherade katalogen axel-war-{{{[version]}}}/webapps
-  * shs-broker-{{{[version]}}}.war
-  * riv-shs-{{{[version]}}}.war
-  * riv-ssek-{{{[version]}}}.war
-  * monitoring-war-{{{[version]}}}.war
-  * hawtio-default-{{{[hawtio-version]}}}.war
+ # Extrahera axel-war-{{{[[version]]}}}.tar.gz
+ # Deploya de önskade war filerna från den extraherade katalogen axel-war-{{{[[version]]}}}/webapps
+  * shs-broker-{{{[[version]]}}}.war
+  * riv-shs-{{{[[version]]}}}.war
+  * riv-ssek-{{{[[version]]}}}.war
+  * monitoring-war-{{{[[version]]}}}.war
+  * hawtio-default-{{{[[hawtio-version]]}}}.war
  # Skapa index i Mongodatabasen genom att köra
-  * {{{axel-war-[version]/docs/mongo/createIndexes.sh}}}
+  * {{{axel-war-[[version]]/docs/mongo/createIndexes.sh}}}
  # Konfigurera
 
 Klar!
 
 
-== Konfigurera ==
+## Konfigurera
 
-Konfigurationsparametrar beskrivs generellt i detta [AxelKonfiguration dokument]. 
+Konfigurationsparametrar beskrivs generellt i detta [[AxelKonfiguration dokument]]. 
 
 För Tomcat gäller:
 
   * Konfigurationsfilerna ligger i `${axel.home}/etc`
   * Vissa integrationskomponenter ligger i `${axel.home}/deploy`
-  * Alla properties kan ligga i samma fil, men de kan också ligga i samma filstruktur som beskrivs [AxelKonfiguration här].
+  * Alla properties kan ligga i samma fil, men de kan också ligga i samma filstruktur som beskrivs [[AxelKonfiguration här]].
  
 
 `axel.home` *måste* sättas som en system property eller som en servlet context parameter, och är per default relativt webappens root-katalog.
@@ -47,13 +47,13 @@ För att peka ut en extern filkatalog (rekommenderas) så måste man prefixa med
 export CATALINA_OPTS="-Daxel.home=file:/opt/axel/"
 }}}
 
-== Exempel på automatiserad installation från source ==
+## Exempel på automatiserad installation från source
 
-Axel finns installerad i en testmiljö hos NMT. I denna miljö byggs och installeras Axel från source. De installationsskript som används i den miljön finns tillgängliga [http://wiki.inera-axel.googlecode.com/git/files/axel_install/ här]
+Axel finns installerad i en testmiljö hos NMT. I denna miljö byggs och installeras Axel från source. De installationsskript som används i den miljön finns tillgängliga [[http://wiki.inera-axel.googlecode.com/git/files/axel_install/ här]]
 
-== Beskrivning av Axels war paketering ==
+## Beskrivning av Axels war paketering
 
-När Axel byggs skapas det ett distributionspaket anpassat för att använda när man vill installera Axel i en web container. Bygger man Axel från source så är sökvägen till paketet {{{inera-axel/platforms/war/distribution-war/target/axel-war-[version].tar.gz}}} och i Maven har paketet groupId {{{se.inera.axel.war}}} och artifactId {{{distribution-war}}}. 
+När Axel byggs skapas det ett distributionspaket anpassat för att använda när man vill installera Axel i en web container. Bygger man Axel från source så är sökvägen till paketet {{{inera-axel/platforms/war/distribution-war/target/axel-war-[[version]].tar.gz}}} och i Maven har paketet groupId {{{se.inera.axel.war}}} och artifactId {{{distribution-war}}}. 
 
 === /bin ===
 
@@ -81,8 +81,8 @@ Innehåller information och konfigurationsfiler för Mongodatabasen och Axels LD
 
 === /webapps ===
 
- * {{{shs-broker-[version].war}}} - SHS-brokern inklusive administrationsgränssnitt
- * {{{riv-shs-[version].war}}} - RIV/SHS-bryggan inklusive administrationsgränssnitt
- * {{{riv-ssek-[version].war}}} - RIV/SSEK-bryggan inklusive administrationsgränssnitt
- * {{{monitoring-war-[version].war}}} - Komponenter för övervakning av Axel t.ex. PingForConfiguration och Axel Health View MBean.
- * {{{hawtio-default-[hawtio-version].war}}} - Hawtio inklusive Jolokia http://hawt.io/ för övervakning och konfiguration av Axel och ingående komponenter såsom Apache Camel.
+ * {{{shs-broker-[[version]].war}}} - SHS-brokern inklusive administrationsgränssnitt
+ * {{{riv-shs-[[version]].war}}} - RIV/SHS-bryggan inklusive administrationsgränssnitt
+ * {{{riv-ssek-[[version]].war}}} - RIV/SSEK-bryggan inklusive administrationsgränssnitt
+ * {{{monitoring-war-[[version]].war}}} - Komponenter för övervakning av Axel t.ex. PingForConfiguration och Axel Health View MBean.
+ * {{{hawtio-default-[[hawtio-version]].war}}} - Hawtio inklusive Jolokia http://hawt.io/ för övervakning och konfiguration av Axel och ingående komponenter såsom Apache Camel.

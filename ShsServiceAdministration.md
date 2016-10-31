@@ -1,7 +1,7 @@
-#summary Administration av SHS-tjänster
+
 <wiki:toc max_depth="2" />
 
-= Administration av SHS-tjänster =
+# Administration av SHS-tjänster
 
 För att sätta upp en egen SHS-tjänst krävs:
  * En produktfil som beskriver tjänsten och dess innehåll.
@@ -12,7 +12,7 @@ För att sätta upp en kommunikation mot en annan parts SHS-tjänst krävs:
  * En överenskommelse mellan två parter (om inte en publik överenskommelse används)
 
 
-== Produkt ==
+## Produkt
 
 === Lista ===
 
@@ -33,12 +33,12 @@ Ett sätt att importera och exportera produktfiler är via XML-redigeringsvyn.
 http://wiki.inera-axel.googlecode.com/git/images/screenshot-product-edit-xml.png
 
 
-== Överenskommelse ==
+## Överenskommelse
 http://wiki.inera-axel.googlecode.com/git/images/screenshot-agreement-list.png
 
 http://wiki.inera-axel.googlecode.com/git/images/screenshot-agreement-edit.png
 http://wiki.inera-axel.googlecode.com/git/images/screenshot-agreement-edit-xml.png
-== Katalog ==
+## Katalog
 
 Lista alla aktörer i SHS-katalogen:
 http://wiki.inera-axel.googlecode.com/git/images/screenshot-directory-list.png

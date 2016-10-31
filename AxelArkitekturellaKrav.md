@@ -1,20 +1,20 @@
-= Arkitekturella krav =
-== Innehåll ==
+# Arkitekturella krav
+## Innehåll
 
 <wiki:toc max_depth="2" />
 
-== Övergripande arkitekturella krav == 
+## Övergripande arkitekturella krav
 
-== T-boken ==
+## T-boken
 
-[Tboken Följsamhet mot T-bokens styrande principer]
+[[Tboken Följsamhet mot T-bokens styrande principer]]
 
-== Principer ==
+## Principer
 
 
 === Öppenhet ===
 
-Alla delar i lösningen ska utvecklas som öppen källkod med licensen [https://www.gnu.org/licenses/lgpl.html LGPL].
+Alla delar i lösningen ska utvecklas som öppen källkod med licensen [[https://www.gnu.org/licenses/lgpl.html LGPL]].
 
 Lösningen ska i sin tur baseras på öppen-källkodskomponenter 
 
@@ -28,15 +28,15 @@ Projektet består av ett antal olika funktioner och komponenter. Dessa komponent
 Ett mål med detta projekt är att det ska vara lätt att använda dessa komponenter och göra egna, anpassade, integrationer där SHS, SSEK och RIV.
 
 
-== Icke funktionella krav ==
+## Icke funktionella krav
 
 TODO
 
 
-== Säkerhet ==
+## Säkerhet
 
 TODO
 
-== Felhantering ==
+## Felhantering
 
 TODO

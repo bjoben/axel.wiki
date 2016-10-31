@@ -1,11 +1,11 @@
-#summary Monitorering och övervakning.
 
-= Övervakning =
 
-== Innehåll ==
+# Övervakning
+
+## Innehåll
 <wiki:toc max_depth="5" />
 
-== JMX ==
+## JMX
 
 JMX är java-världens standard vad gäller hälso- och driftsövervakning.
 Som standard (JSR-160) används för det mesta RMI som protokoll för att komma åt dessa värden från en övervakningsagent, och det funkar även med Axel.
@@ -16,9 +16,9 @@ Dessa körs sedan t.ex. i en standard Apache Tomcat eller Apache Karaf OSGi-cont
 Förutom 3:e-parts standardkomponenternas mätvärden (som räcker utmärkt) planeras det att tillföra Axel egna anpassade mätpunkter för t.ex. SHS-meddelanden etc.
 
 
-== Jolokia ==
+## Jolokia
 
-Kopierat från [http://www.jolokia.org/ Jolokia's] website:
+Kopierat från [[http://www.jolokia.org/ Jolokia's]] website:
 
   _Jolokia is a JMX-HTTP bridge giving an alternative to JSR-160 connectors. It is an agent based approach with support for many platforms. In addition to basic JMX operations it enhances JMX remoting with unique features like bulk requests and fine grained security policies._
 
@@ -27,9 +27,9 @@ Det betyder att man kan hämta JMX mätvärden över HTTP med ett REST-api.
 Jolokia är medpaketerat i Apache Karaf-distributionen av Axel, 
 men medföljer i paketeringen av HawtIO som man kan driftsätta själv i Apache Tomcat. Man kan naturligtvis även deploya Jolokia separat i Tomcat.
 
-== HawtIO ==
+## HawtIO
 
-Saxat från [http://hawt.io HawtIO]'s website:
+Saxat från [[http://hawt.io HawtIO]]'s website:
 
   _hawtio is a lightweight and modular HTML5 web console with lots of plugins for managing your Java stuff_
 
@@ -41,14 +41,14 @@ HawtIO använder i sin tur Jolokia för att komma åt JMX-värden.
 HawtIO är medpaketerat i Apache Karaf-distributionen av Axel, men 
 ingår som en standardkomponent i RedHat JBoss Fuse 6.1 t.ex. men måste deployas separat som en WAR-fil i Apache Tomcat, JBoss eller annan applikationsserver eller som en bundle i en OSGi-miljö.
 
-I Axel finns en health MBean implementerad enligt [http://hawt.io/plugins/health/ specifikationen] för hawtios Health plugin. Det innebär att man kan se Axels nuvarande status i Healthfliken i hawtios gränssnitt. Är Axel inte fullt fungerande dyker det upp information om felen i gränssnittet. 
+I Axel finns en health MBean implementerad enligt [[http://hawt.io/plugins/health/ specifikationen]] för hawtios Health plugin. Det innebär att man kan se Axels nuvarande status i Healthfliken i hawtios gränssnitt. Är Axel inte fullt fungerande dyker det upp information om felen i gränssnittet. 
 
 
-== Loggar ==
+## Loggar
 
-Systemloggar och transakationsloggar beskrivs separat i [AxelLoggning detta dokument].
+Systemloggar och transakationsloggar beskrivs separat i [[AxelLoggning detta dokument]].
 
-== !PingForConfiguration ==
+## !PingForConfiguration
 
 _!PingForConfiguration_ är en tjänst definierad inom ramen för RIV. 
 Alla applikationer ska i övervakningssyfte kunna svara på frågan om alla
@@ -56,11 +56,11 @@ funktioner inom applikationen fungerar eller om driftstörning råder, samt konf
 
 Axel implementerar för närvarande version 1.0 av !PingForConfiguration tjänsten. !PingForConfiguration implementationen använder sig av Axels health check MBean. Rapporteras det inga fel så returneras det konfigurationsinformation som t.ex. alla systemvariabler och information om minnesutnyttjande. När ett fel rapporteras så returneras ett soap fault med information om första hittade felet i faultstring och i soap faultets details element returneras ett healthReport element med information om alla hittade fel. I version 1.1 av !PingForConfiguration så verkar det komma ändringar som kommer att förändra detta beteende.
 
-== Tjänster ==
+## Tjänster
 
 Axel tillhandahåller några tjänster av olika typ t.ex. SHS, SOAP, REST, samt använder i sin tur andra tjänster för att fungera.
 
-Systemsamverkan kan hittas under rubriken [ArkitekturAxel Arkitektur] för Axel och de olika komponenterna.
+Systemsamverkan kan hittas under rubriken [[ArkitekturAxel Arkitektur]] för Axel och de olika komponenterna.
 
 Här listas de viktigaste externa tjänster som tillhandahålls vars mätvärden kan vara intressanta. 
 
@@ -77,7 +77,7 @@ Här listas de viktigaste externa tjänster som tillhandahålls vars mätvärden
 ||  riv2shs  || HTTP/SOAP  || Tar emot ett RIV-meddelande och konverterar till SHS  ||
 
 
-== Köer ==
+## Köer
 
 ==== SHS Broker ====
 
@@ -92,14 +92,14 @@ Använder bara en kö i dagsläget.
 Använder inga JMS-köer i dagsläget.
 
 
-== Övervakningspunkter ==
+## Övervakningspunkter
 
 ==== Generellt ====
 
 ===== Axel Health =====
 
 || *MBean* || *Operation* || *Beskrivning* ||
-|| se.inera.axel:type=!ShsNode,service=Health ||  || En MBean utvecklad efter [http://hawt.io/plugins/health/ Hawtio Health MBean konvention].  ||
+|| se.inera.axel:type=!ShsNode,service=Health ||  || En MBean utvecklad efter [[http://hawt.io/plugins/health/ Hawtio Health MBean konvention]].  ||
 || || health || Returnerar Axels hälsostatus i ett JMX kompatibelt format läsbart från alla JMX klienter. ||
 || || healthList || Returnerar Axels hälsostatus som en {{{List<HealthStatus>}}} som passar bra för verktyg som Jolokia som omvandlar resultatet till JSON. ||
 
@@ -175,7 +175,7 @@ Kritiska Camel integrationsflöden:
 || direct:sendAsynchRemote || org.apache.camel:context={host}/shs-receiveservice,type=routes,name="direct:sendAsynchRemote" || || 
 || activemq:queue:axel.shs.in || org.apache.camel:context={host}/shs-receiveservice,type=routes,name="activemq:queue:axel.shs.in" || Den asynkrona meddelandehanteringen plockar upp meddelanden från kön och processar dom i det här steget. ||
 
-Se beskrivningen av [ShsImplementationsVy#shs-receiveservice denna komponent]
+Se beskrivningen av [[ShsImplementationsVy#shs-receiveservice denna komponent]]
 
 ===== shs-deliveryservice =====
 
@@ -187,7 +187,7 @@ Kritiska Camel integrationsflöden:
 || direct:listMessages || org.apache.camel:context={host}/shs-deliveryservice,type=routes,name="direct:listMessages" || Hanteringen av listning av meddelanden. ||
 || direct:ackMessage || org.apache.camel:context={host}/shs-deliveryservice,type=routes,name="direct:ackMessage" || Hanteringen av ackning av meddelanden. ||
 
-Se beskrivningen av [ShsImplementationsVy#shs-deliveryservice denna komponent]
+Se beskrivningen av [[ShsImplementationsVy#shs-deliveryservice denna komponent]]
 
 ===== shs-scheduler =====
 
@@ -203,7 +203,7 @@ Kritiska Camel integrationsflöden:
 
 
 
-Se beskrivningen av [ShsImplementationsVy#shs-scheduler denna komponent]
+Se beskrivningen av [[ShsImplementationsVy#shs-scheduler denna komponent]]
 
 ==== RIV/SHS Bridge ====
 
@@ -213,4 +213,4 @@ Kritiska Camel integrationsflöden:
 ||riv2shs || org.apache.camel:context={host}/riv-shs,type=routes,name="riv2shs"|| Tar emot RIV-anrop för konvertering till SHS ||
 ||shs2riv || org.apache.camel:context={host}/riv-shs,type=routes,name="shs2riv"|| Tar emot SHS-anrop för konvertering till RIV ||
 
-Se beskrivningen av [RivShsImplementationsVy#riv-shs-bridge denna komponent]
+Se beskrivningen av [[RivShsImplementationsVy#riv-shs-bridge denna komponent]]

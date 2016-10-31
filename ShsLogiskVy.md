@@ -1,6 +1,6 @@
-#summary One-sentence summary of this page.
 
-== SHS Komponenter ==
+
+## SHS Komponenter
 
 Samtliga komponenter i SHS funktionen. Se ShsImplementationsVy för närmare beskrivning av dessa komponenter.
 

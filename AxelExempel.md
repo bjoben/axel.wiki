@@ -1,8 +1,8 @@
-#summary Exempel på Axel-användning.
 
-= Exempel =
 
-== Elektroniska intyg ==
+# Exempel
+
+## Elektroniska intyg
 
 Ett användningsområde för Axel är överföring av 
 
@@ -10,7 +10,7 @@ Ett användningsområde för Axel är överföring av
   * elektroniska körkortsintyg till Transportstyrelsen
   * sjukintyg till försäkringsbolag
 
-== SHS ==
+## SHS
 
 Alla användningsområden där SHS kan användas för överföring av filer till och från myndigheter.
 

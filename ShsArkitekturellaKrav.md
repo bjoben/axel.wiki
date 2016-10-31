@@ -1,12 +1,12 @@
-#summary Arkitekturella krav för SHS server
 
-== Övergripande arkitekturella krav ==
 
-Övergripande krav på implementationen specificeras i [AxelArkitekturellaKrav detta dokument].
+## Övergripande arkitekturella krav
 
-== SHS 1.2 ==
+Övergripande krav på implementationen specificeras i [[AxelArkitekturellaKrav detta dokument]].
 
-Denna server implementerar version 1.2 av [SHS]-specifikationen.
+## SHS 1.2
+
+Denna server implementerar version 1.2 av [[SHS]]-specifikationen.
 Detta medför att de krav som ställs på en implementation genom de dokumenten måste uppfyllas. T.ex. bestämmelser om certifikat, felhantering och interaktion mellan klienter och servrar.
 
 Genomförda och av Försäkringskassan godkända interoptester krävs också.

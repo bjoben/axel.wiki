@@ -1,16 +1,16 @@
 <wiki:toc max_depth="3" />
 
-= Komponenter =
+# Komponenter
 
-== riv-shs-bridge ==
+## riv-shs-bridge
 
 http://wiki.inera-axel.googlecode.com/git/images/riv-shs-bridge.png
 
-== riv-shs-webconsole ==
+## riv-shs-webconsole
 
 http://wiki.inera-axel.googlecode.com/git/images/RIV-SHS%20Webconsole.png
 
-= Databaser =
+# Databaser
 
 Mappningsdatabasen består av en MongoDB-collection vid namn _rivShsServiceMapping_ som har strukturen:
 
@@ -27,7 +27,7 @@ Mappningsdatabasen består av en MongoDB-collection vid namn _rivShsServiceMappi
 Denna databas hanteras genom en spring-data-mongo-instansierad !RivShsServiceMappingRepository-javaböna i riv-shs-bridge.
 
 
-= Tjänster =
+# Tjänster
 
 Exponerar följande tjänster:
 
@@ -36,7 +36,7 @@ Exponerar följande tjänster:
 || shs2riv || Camel/HTTP || Tar emot SHS-meddelanden och konverterar till RIV ||
 || !RivShsServiceMappingRepository || Java/OSGi || Hanterar administration av mappningsdatabasen ||
 || !RivShsMappingService || Java/OSGi || Mappar mellan SHS-värden och RIV-värden etc. Se RivShsAnvandningsfall ||
-|| !ShsPluginRegistration || OSGi || Registrerar denna komponent som en synkron plugin i SHS-brokern. Läs mer [ShsImplementationsVy#shs-router här] ||
+|| !ShsPluginRegistration || OSGi || Registrerar denna komponent som en synkron plugin i SHS-brokern. Läs mer [[ShsImplementationsVy#shs-router här]] ||
 
 Interface som används av RIV/SHS konverteringsrutinerna för att mappa SHS produkt till RIV-tjänst osv:
 

@@ -1,4 +1,4 @@
-== Tjänstekatalog för SHS ==
+## Tjänstekatalog för SHS
 
 Som tjänstekatalog använder SHS en nationell LDAP-katalog som driftas och förvaltas av Försökringskassan.
  
@@ -10,7 +10,7 @@ För Axels del gäller att man kan konfigurera en lokal LDAP-katalog om man vill
 
 Man kan konfigurera upp till 3 olika LDAP-servrar med olika URL:ar till respektive läs/skriv-areor, men default är att bara den nationella katalogen konfigureras.
 
-Läs även i [ShsImplementationsVy#shs-directory-ldap implementationsdokumentationen].
+Läs även i [[ShsImplementationsVy#shs-directory-ldap implementationsdokumentationen]].
 
 === Konfigurera Lokal LDAP för SHS ===
 

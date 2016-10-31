@@ -1,18 +1,18 @@
-== Konfigurera Mongo databasen ==
+## Konfigurera Mongo databasen
 
 === Replica Sets ===
 
 Mongo databasen rekommenderas att
  
- * sätta upp som [http://docs.mongodb.org/manual/replication/ replica sets] i produktionsmiljö.
+ * sätta upp som [[http://docs.mongodb.org/manual/replication/ replica sets]] i produktionsmiljö.
 
 === Databas struktur ===
 
-Axel skapar ett antal collections i Mongo databasen. Se beskrivning för [ShsImplementationsVy#Databaser Axel databasen].
+Axel skapar ett antal collections i Mongo databasen. Se beskrivning för [[ShsImplementationsVy#Databaser Axel databasen]].
 
 === Kopplingen mellan applikation och Mongo databasen ===
 
-För beskrivningen av konfiguration av koppling mellan Axel applikationen och Mongo databasen se [AxelKonfiguration#se.inera.axel.mongodb.cfg här].
+För beskrivningen av konfiguration av koppling mellan Axel applikationen och Mongo databasen se [[AxelKonfiguration#se.inera.axel.mongodb.cfg här]].
 
 
 === Indexer ===
@@ -80,7 +80,7 @@ Därmed kan maximalt 50 trådar samtidigt försöka komma åt databasen.
 
 Dessutom finns parametern waitQueueTimeoutMS som anger hur länge en tråd ska maximalt vänta på en koppling till databasen.
 
-För URI parameter dokumentation se [http://docs.mongodb.org/manual/reference/connection-string/ här].
-För Mongo Java driver dokumentation se [http://api.mongodb.org/java/current/ här].
+För URI parameter dokumentation se [[http://docs.mongodb.org/manual/reference/connection-string/ här]].
+För Mongo Java driver dokumentation se [[http://api.mongodb.org/java/current/ här]].
 
-Om kopplingar till Mongo databasen blir en flaskhals i applikationen så kan detta justeras med hjälp av ovannämnde URI parametrarna som sätts i konfigurationsfilen [http://code.google.com/p/inera-axel/wiki/AxelKonfiguration#se.inera.axel.mongodb.cfg se.inera.axel.mongodb.cfg].
+Om kopplingar till Mongo databasen blir en flaskhals i applikationen så kan detta justeras med hjälp av ovannämnde URI parametrarna som sätts i konfigurationsfilen [[http://code.google.com/p/inera-axel/wiki/AxelKonfiguration#se.inera.axel.mongodb.cfg se.inera.axel.mongodb.cfg]].

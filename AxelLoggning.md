@@ -1,10 +1,10 @@
-#summary Loggning och spårning
 
-= Loggning =
 
-== Systemloggar ==
+# Loggning
 
-Alla delar i Axel (utvecklade under detta projekt) använder sig av [http://www.slf4j.org/ SLF4J] och i första hand log4j.
+## Systemloggar
+
+Alla delar i Axel (utvecklade under detta projekt) använder sig av [[http://www.slf4j.org/ SLF4J]] och i första hand log4j.
 
 Axel-specifika logg-namn börjar på "`se.inera.axel.`"
 
@@ -15,11 +15,11 @@ Defaultinställningarna:
   * Karaf: loggar till osgi:s log service
   * Tomcat: loggar till konsollen dvs `catalina.out`
 
-Det finns tankar på att införa [http://wiki.apache.org/logging-log4j/NDCvsMDC MDC- och/eller NDC]-loggning baserat på process-steg och transaktionsid för att kunna följa flöden i systemloggarna, men ingenting är infört än.
+Det finns tankar på att införa [[http://wiki.apache.org/logging-log4j/NDCvsMDC MDC- och/eller NDC]]-loggning baserat på process-steg och transaktionsid för att kunna följa flöden i systemloggarna, men ingenting är infört än.
 
 Fel från alla subsystem loggas på ERROR-nivån och WARN-nivån bereonde på hur allvarligt felet är.
 
-== Transaktionsloggar ==
+## Transaktionsloggar
 
 Generella auditloggar som loggar alla tjänsteanrop på alla interface med trafikdata och innehåll är ännu inte infört. 
 
@@ -30,7 +30,7 @@ Felaktiga transaktioner hanteras separat (i samma databas).
 
 Det finns (snart) även en arkiveringsfunktion som rensar meddelanden efter olika regler och schemaläggningar.
 
-Se vidare beskrivningen av [ShsImplementationsVy#Meddelandedatabas meddelandedatabasen].
+Se vidare beskrivningen av [[ShsImplementationsVy#Meddelandedatabas meddelandedatabasen]].
 
 === RIV/SHS-brygga ===
 

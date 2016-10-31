@@ -1,11 +1,11 @@
-#summary One-sentence summary of this page.
+
 
 
 <wiki:toc maxDepth="2" />
 
-= Komponenter =
+# Komponenter
 
-== shs-receiveservice ==
+## shs-receiveservice
 
 Komponenten 'shs-receiveservice' är den styrande komponenten som tar emot meddelandet och styr flödet.
 
@@ -17,7 +17,7 @@ http://wiki.inera-axel.googlecode.com/git/images/shs-receiveservice-asynch-seq-1
 
 
 
-== shs-deliveryservice ==
+## shs-deliveryservice
 
 http://wiki.inera-axel.googlecode.com/git/images/shs-deliveryservice.png
 
@@ -27,7 +27,7 @@ Komponenten 'shs-deliveryservice' är den styrande komponenten som tar emot anro
 
 http://wiki.inera-axel.googlecode.com/git/images/shs-deliveryservice-sequence.png
 
-== shs-router ==
+## shs-router
 
 Innehåller logik för att slå upp externa och interna mottagare, samt synkrona pluginer.
 
@@ -65,72 +65,72 @@ Exempel som använder en plugin-registration enligt ovan:
 Den här metoden får ses lite som en temporär lösning då en bättre metod att routa och registrera integrationer måste tas fram.
 
 
-== shs-scheduler ==
+## shs-scheduler
 
 Denna modul innehåller ett antal schemalagda cronjobbs-rutiner för att bl.a. rensa och arkivera meddelanden i databasen.
 Syftet är bland annat att begränsa storleken på databasen, rensa bort meddelanden som inte får långtidssparas och se till att inga meddelanden fastnar.
 
 Jobben är schedulerade m.h.a quartz i ett camel-context i denna komponent. Dessa jobb anropar sedan tjänster i shs messagelog-komponenten.
 
-Se även [AxelKonfiguration#se.inera.axel.shs.broker.cfg konfigurationsfilen] och [AxelOvervakning#shs-scheduler övervakningspunkterna] för denna komponent.
+Se även [[AxelKonfiguration#se.inera.axel.shs.broker.cfg konfigurationsfilen]] och [[AxelOvervakning#shs-scheduler övervakningspunkterna]] för denna komponent.
 
 
-== shs-cmdline ==
+## shs-cmdline
 
 Innehåller en SHS kommandoradsklient som kan användas för att skicka och hämta SHS-meddelanden. Kan t.ex. användas för att testa
 setuper, men även, givetvis, för enklare script-integrationer mellan affärssystem och SHS-nätverket.
 
-Denna är implementerad med Apache Camel och använder sig av modulen [#shs-camel shs-camel].
+Denna är implementerad med Apache Camel och använder sig av modulen [[#shs-camel shs-camel]].
 
-Se även [ShsCmdlineManual användarhandledningen] av denna kommandoradsklient.
+Se även [[ShsCmdlineManual användarhandledningen]] av denna kommandoradsklient.
 
-== shs-camel ==
+## shs-camel
 
-Denna modul innehåller processorer och typ-konverterare m.m. som bygger på modulen [#shs-protocol shs-protocol], men är anpassade för Apache Camel.
+Denna modul innehåller processorer och typ-konverterare m.m. som bygger på modulen [[#shs-protocol shs-protocol]], men är anpassade för Apache Camel.
 
 Med dessa blir det lättare att göra mer direkta SHS-integrationer i Camel som då fullt ut kan utnyttja alla EIP-patterns, protokoll-adaptrar och möjligheter i dessa plattformar.
 
-Se [ShsCamelManual utvecklarhandledningen] för denna modul.
+Se [[ShsCamelManual utvecklarhandledningen]] för denna modul.
 
-Javadocen finns [http://wiki.inera-axel.googlecode.com/git/javadoc/shs-camel/index.html här]
+Javadocen finns [[http://wiki.inera-axel.googlecode.com/git/javadoc/shs-camel/index.html här]]
 
 *Obs* Denna version är en tidig version som inte riktigt motsvarar det som är planerat.
 
 http://wiki.inera-axel.googlecode.com/git/images/shs-camel-converter.png
 
 
-== shs-protocol ==
+## shs-protocol
 
 Innehåller XML- och MIME-strukturer som motsvarar SHS1.2-formatet, samt marshallers, konverterare, exceptions och andra bas-funktioner som används av alla andra SHS-komponenter för att kunna kommunicera med SHS-protokollet.
 
-Javadocen finns [http://wiki.inera-axel.googlecode.com/git/javadoc/shs-protocol/index.html här]
+Javadocen finns [[http://wiki.inera-axel.googlecode.com/git/javadoc/shs-protocol/index.html här]]
 
 http://wiki.inera-axel.googlecode.com/git/images/shs-protocol.png
 
-== shs-broker-api ==
+## shs-broker-api
 
-Denna modul innhåller API för de funktioner och tjänster som används av SHS-brokerns [#shs-receiveservice] och [#shs-deliveryservice] för att implementera logiken i SHS 1.2-implementationen.
+Denna modul innhåller API för de funktioner och tjänster som används av SHS-brokerns [[#shs-receiveservice]] och [[#shs-deliveryservice]] för att implementera logiken i SHS 1.2-implementationen.
 
-Javadocen finns [http://wiki.inera-axel.googlecode.com/git/javadoc/shs-broker-api/index.html här]
+Javadocen finns [[http://wiki.inera-axel.googlecode.com/git/javadoc/shs-broker-api/index.html här]]
 
 http://wiki.inera-axel.googlecode.com/git/images/shs-broker-api-services.png
 
-Som synes mostsvarar de flesta interface accesslager till olika data-källor. Dessa datakällor administreras via särskilda admin-tjänster per komponent. Adminstjänsterna kan t.ex. användas av ett admin-gränssnitt (Se [#shs-webconsole]) eller exponeras som REST-tjänster.
+Som synes mostsvarar de flesta interface accesslager till olika data-källor. Dessa datakällor administreras via särskilda admin-tjänster per komponent. Adminstjänsterna kan t.ex. användas av ett admin-gränssnitt (Se [[#shs-webconsole]]) eller exponeras som REST-tjänster.
 
 http://wiki.inera-axel.googlecode.com/git/images/shs-broker-api-admin-services.png
 
 
-== shs-webconsole ==
+## shs-webconsole
 
-Admingränssnittet beskrivs i AxelAdministration och är implementerat med [http://wicket.apache.org/ Apache Wicket].
+Admingränssnittet beskrivs i AxelAdministration och är implementerat med [[http://wicket.apache.org/ Apache Wicket]].
 
 I huvudsak dessa komponenter används för SHS admin-gränssnitt:
 
 http://wiki.inera-axel.googlecode.com/git/images/SHS%20Webconsole.png
 
-= Databaser = 
+# Databaser # 
 
-== Meddelandedatabas ==
+## Meddelandedatabas
 
 SHS-brokern sparar alla meddelanden i en databas som består av två delar: 
 
@@ -139,7 +139,7 @@ SHS-brokern sparar alla meddelanden i en databas som består av två delar:
 
 Båda dessa finns idag implementerade i MongoDB och den sistnämnda även som en ren filsystem-implementation. 
 
-I denna implementation används [http://projects.spring.io/spring-data-mongodb/ Spring Data MongoDB] som accesslager
+I denna implementation används [[http://projects.spring.io/spring-data-mongodb/ Spring Data MongoDB]] som accesslager
 
 http://wiki.inera-axel.googlecode.com/git/images/messagestore2.png
 
@@ -163,12 +163,12 @@ i sin helhet som ett underdokument enligt förljande format:
 		"documentType" : "SIMPLE",
 		"sequenceType" : "EVENT",
 		"status" : "TEST",
-		"originatorOrFrom" : [
+		"originatorOrFrom" : [[
 			{
 				"value" : "0000000000.jmeter",
 				"_class" : "se.inera.axel.shs.xml.label.From"
 			}
-		],
+		]],
 		"to" : {
 			"value" : "0000000000.jmeter"
 		},
@@ -179,15 +179,15 @@ i sin helhet som ett underdokument enligt förljande format:
 		"datetime" : ISODate("2014-02-12T10:45:56Z"),
 		"content" : {
 			"contentId" : "ea0aea60-c77e-4411-9d49-86c48f7fe042",
-			"dataOrCompound" : [
+			"dataOrCompound" : [[
 				{
 					"datapartType" : "properties",
 					"filename" : "system.properties",
 					"_class" : "se.inera.axel.shs.xml.label.Data"
 				}
-			]
+			]]
 		},
-		"history" : [
+		"history" : [[
 			{
 				"nodeId" : "axel",
 				"contentId" : "ea0aea60-c77e-4411-9d49-86c48f7fe042",
@@ -197,7 +197,7 @@ i sin helhet som ett underdokument enligt förljande format:
 				"datetime" : ISODate("2014-02-12T10:45:57.109Z"),
 				"comment" : "Received"
 			}
-		]
+		]]
 	},
 	"state" : "QUARANTINED",
 	"stateTimeStamp" : ISODate("2014-02-12T10:45:57.318Z"),
@@ -210,7 +210,7 @@ i sin helhet som ett underdokument enligt förljande format:
 }}}
 
 === shs-messagestore-mongodb ===
-MongoDB-versionen av !MessageStore-databasen är implementerad ovanpå [http://docs.mongodb.org/manual/core/gridfs/ GridFS] som är
+MongoDB-versionen av !MessageStore-databasen är implementerad ovanpå [[http://docs.mongodb.org/manual/core/gridfs/ GridFS]] som är
 en variant att lagra godtyckligt stora filer via MongoDB-tekniken varvid man har möjligheten att utnyttja MongoDBs replica-funktioner t.ex.
 Filerna sparas med filnamn satt till SHS-meddelandets _txId_ och kan även hanteras med verktyget _mongofiles_ som följer med MongoDB.
 
@@ -219,7 +219,7 @@ File-implementationen använder vanlig java blocking I/O och kan vara att föred
 eller föredrar att lagra sina filer i ett vanligt filsystem.
 
 
-== Agreements ==
+## Agreements
 
 Agreementfilerna lagras som strukturerade dokument i MongoDB-databasen.
 
@@ -240,12 +240,12 @@ Agreement-strukturen, _mongoShsAgreement_, ser ut så här:
 			"commonName" : "Axel test",
 			"value" : "0000000000"
 		},
-		"product" : [
+		"product" : [[
 			{
 				"commonName" : "testProdukt1",
 				"value" : "00000000-0000-0000-0000-000000000001"
 			}
-		],
+		]],
 		"customer" : {
 			"commonName" : "Axel test",
 			"value" : "0000000000"
@@ -280,7 +280,7 @@ Agreement-strukturen, _mongoShsAgreement_, ser ut så här:
 }
 }}}
 
-== Produkter ==
+## Produkter
 
 Produktfilerna lagras som strukturerade dokument i MongoDB-databasen.
 
@@ -300,7 +300,7 @@ Produkt-strukturen, _mongoShsProduct_, ser ut så här:
 	"principal" : {
 		"value" : "0000000000"
 	},
-	"data" : [
+	"data" : [[
 		{
 			"datapartType" : "xml",
 			"minOccurs" : "1",
@@ -312,19 +312,19 @@ Produkt-strukturen, _mongoShsProduct_, ser ut så här:
 				"transferEncoding" : "binary"
 			}
 		}
-	],
+	]],
 	"description" : "Testprodukt5"
 }
 }}}
 
 
-== Tjänstekatalog ==
+## Tjänstekatalog
 
 === shs-directory-ldap ===
 
 Denna komponent utgör access-lagret för SHS katalogtjänst genom LDAP-protokollet m.h.a. spring-ldap.
 
-Uppslagningarna i _!DirectoryService_ cachas i en EHCache-instans som går att [AxelKonfiguration#shs-ehcache.xml konfigurera] som man vill. Detta för att minska anropen till LDAP-katalogen då många meddelanden passerar brokern.
+Uppslagningarna i _!DirectoryService_ cachas i en EHCache-instans som går att [[AxelKonfiguration#shs-ehcache.xml konfigurera]] som man vill. Detta för att minska anropen till LDAP-katalogen då många meddelanden passerar brokern.
 
 Tjänste-interfacen:
 

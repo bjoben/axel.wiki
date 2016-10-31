@@ -1,7 +1,7 @@
-#summary Administration av RIV/SHS-tjänstemappning
+
 <wiki:toc max_depth="2" />
 
-= RIV/SHS Administration =
+# RIV/SHS Administration
 
 Uppläggning av nya RIV/SHS-tjänstemappningar görs lättast via admin-web-gränssnittet.
 Där lägger man upp:

@@ -1,6 +1,6 @@
-#summary Följsamhet mot T-bokens styrande principer
 
-= IT2: Informationssäkerhet =
+
+# IT2: Informationssäkerhet
 
 || _*Förutsättningar att uppfylla*_ || *Uppfyllnad* ||
 || _Verksamhetskritiskt IT-stöd designas för att möta verksamhetens krav på tillgänglighet vid frånfall av ett externt beroende. Ju fler beroenden till andra komponenters tillgänglighet, desto lägre egen tillgänglighet._ || Axel är infrastrukturellt en självständig instans vars tillgänglighet inte är beroende av andra komponenter för att vara tillgänglig. Däremot ligger det i Axels design som meddelandetjänst att Nationella tjänsteplattformen (NTJP) och extern aktör behöver vara tillgängliga för att skicka eller ta emot synkrona meddelanden via SHS eller SSEK(eftersom meddelandet annars inte har någon som skickar eller tar emot). ||
@@ -11,7 +11,7 @@
 || _Förutsättningar för spårbarhet etableras i form av loggningsregler för komponenter som deltar i säkert informationsutbyte._ || Tjänstekonsument och tjänsteproducent ansvarar för att följa de krav som finns på spårbarhet. Axel vidareförmedlar endast meddelanden och för logg över transaktioner för administration. ||
 || _Interoperabla, internationellt beprövade och för leverantörer tillgängliga standarder tillämpas för kommunikation mellan parter som har upprättat tillit._ || Kommunikation med NTJP följer nationella tjänstekontrakt. Kommunikation externt sker enligt SHS specifikation 1.2 (för vilken Axel har certifierats av Försäkringskassan). SSEK-kommunikationen är uppbyggd på liknande sätt som SHS och som första extern aktör tillkommer Skandia, vilka förvaltar specifikationerna för SSEK. ||
 
-= <br>IT3: Nationell funktionell skalbarhet =
+# <br>IT3: Nationell funktionell skalbarhet
 
 || _*Förutsättningar att uppfylla*_ || *Uppfyllnad* ||
 || _Nationella tjänstekontrakt definieras med nationell täckning som funktionell omfattning. Det är möjligt för ett centraliserat verksamhetssystem som användas av alla verksamheter i Sverige att realisera varje standardiserat tjänstekontrakt. Det får inte finnas underförstådda funktionella avgränsningar till regioner, kommuner, landsting eller andra organisatoriska avgränsningar i nationella tjänstekontrakt._ |||| Axel vidareförmedlar meddelanden enligt definierade standarder. Själva noden är skalbar så tillvida att fler aktörer både internt eller externt kan anslutas samt att ett ökat antal meddelanden inom överskådlig framtid kan hanteras. ||
@@ -19,7 +19,7 @@
 || _Integration ska ske över en integrationsinfrastruktur (t.ex. virtualiseringsplattform) som möjliggör uppföljning av tjänsteproducenters fullföljande av SLA._ || Axel är just en sådan integrationsinfrastrukturkomponent i sig själv. ||
 || _System och e-tjänster som upphandlas kan utökas med fler organisationer som kunder utan krav på infrastrukturella ingrepp (jämför s.k. SaaS)_ || System och e-tjänster kan utökas och utnyttja Axel genom NTJP. Det skulle kunna vara aktuellt med vissa infrastrukturella ingrepp i form av t ex routingregler om det beslutas att ansluta en extern aktör som använder en helt ny webservice/standard eller liknande. ||
 
-= <br>IT4: Lös koppling =
+# <br>IT4: Lös koppling
 
 || _*Förutsättningar att uppfylla*_ || *Uppfyllnad* ||
 || _Meddelandeutbyte baseras på att kommunikation etableras utgående från vem som äger informationen som ska konsumeras eller berikas, inte vilket system, plattform, datalager eller tekniskt gränssnitt som informationsägaren för stunden använder för att hantera informationen. Genom centralt administrerad förmedlingstjänst skapas lös koppling mellan informationskonsument och informationsägarens tekniska lösning._ || Axel är tänkt att underlätta just ett sådant meddelandeutbyte. Routing sker från avsändare till mottagare och innehållet i meddelandet som vidareförmedlas är egalt. Axel breddar NTJP:s informationsutbyte genom att lägga till fler standarder och är liksom NTJP en centralt administrerad förmedlingstjänst. ||
@@ -31,7 +31,7 @@
 || _Befintliga system behöver anpassas till nationella tjänstekontrakt. Detta kan göras av leverantörer direkt i produkten, eller genom fristående integrationskomponenter (”anslutningar”). En anslutning bör ligga nära (logiskt vara en del av) det system som ansluts, oavsett om det är i rollen som konsument eller producent för anslutningen som genomförs._ || Man kan utgå ifrån att nya tjänster anpassas till detta, men det är inget som Axel behöver ta hänsyn till som meddelandetjäst. ||
 || _Interoperabla standarder för meddelandeutbyte tillämpas, så att integration med till exempel en Web Service kan utföras utan att anropande system behöver tillföras en för tjänsteproducenten specialskriven integrationsmodul (s.k. agent)._ || Axel har genomgått interoperabilitetstester mot Försäkringskassan och certifierats. Endast interoperabla standarder används. ||
 
-= <br>IT5: Lokalt driven e-tjänsteförsörjning =
+# <br>IT5: Lokalt driven e-tjänsteförsörjning
 || _*Förutsättningar att uppfylla*_ || *Uppfyllnad* ||
 || _När utveckling av källkod är en del av en tjänsteleverans skall följande beaktas:<br>•	Alla leveranser tillgängliggörs under öppen källkodslicens. Valet av licensformer samordnas nationellt genom rekommendationer.<br>•	Utvecklingen bedrivs från start i en allmänt tillgänglig (över öppna nätverk) projektinfrastruktur där förvaltningsorganisation kan förändras över tiden inom ramen för en kontinuerligt tillgänglig projektinfrastruktur (analogi: ”Projektplatsen för e-tjänsteutveckling”). <br>•	Det innebär full insyn och åtkomst för utvecklare till källkod, versionshantering, ärendehantering, stödforum och andra element i en projektinfrastruktur under projektets och förvaltningens hela livscykel.<br>•	Upphandlade e-tjänster fungerar på de vanligaste plattformarna hos vårdgivarna och hos nationella driftspartners (Windows, Linux, Unix) t.ex. genom att vara byggda för att exekvera på en s.k. Java virtuell maskin.<br>•	Gemensam referensmodell för e-tjänsters interna uppbyggnad stimulerar och förenklar återanvändning och överföring av förvaltningsansvar mellan organisationer._ || Denna lösning är öppen källkod och publicerad på Google Code enligt RIVTA-riktlinjer för detta. Utvecklingen har bedrivits på Google Code från start, med möjlighet till full insyn. https://code.google.com/p/inera-axel/ ||
 || _Minsta möjliga – men tillräcklig – mängd standarder och stödjande gemensamma grundbultar för nationella e-tjänstekanaler säkerställer att även utvecklingsenheter i mindre organisationer kan bidra med e-tjänster för en integrerad användarupplevelse och att en gemensam back-office för anslutning av huvudmän till e-tjänster finns etablerad. I den mån etablerade standarder med bred tillämpning i kommersiella e-tjänster finns (t.ex. för single-sign-on), bör de användas i syfte att möjliggöra upphandling av hyllprodukter._ || Axel är inte en e-tjänst. ||
@@ -39,7 +39,7 @@
 || _Nationell (eller regional – beroende på sammanhang vård/omsorg) förvaltning är etablerad (t.ex. s.k. Portal Governance), med effektiva processer för att införliva lokalt utvecklade e-tjänster i nationella e-tjänstekanaler. Systematisk och effektiv allokering av resurser för drift är en viktig grundförutsättning._ || Axel är inte en e-tjänst. ||
 || _Genom lokal governance och tillämpning av det nationella regelverket får lokala projekt den stöttning som behövs för att från början bygga in förutsättningar för integration i samordnade (t.ex. nationella) e-tjänstekanaler._ || Axel är inte en e-tjänst. ||
 
-= <br>IT6: Samverkan i federation =
+# <br>IT6: Samverkan i federation
 || _*Förutsättningar att uppfylla*_ || *Uppfyllnad* ||
 || _Att gemensamma gränssnitt i alla federativa utbyten finns framtagna och beskrivna, vilket möjliggör kostnadseffektiva och leverantörsneutrala lösningar._ || RIV-TA, SHS- och SSEK-standarder tillämpas. ||
 || _Det behövs organ och processer för att godkänna utgivare av elektroniska identitetsintyg och certifikat som är giltiga i federationen._ || SITHS HCC certifikat används i enlighet med T-boken och RIV-TA2.1. Sterias servercertifikat CA2 används för kommunikation externt. ||

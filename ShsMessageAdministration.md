@@ -1,13 +1,13 @@
-#summary Administration av SHS-meddelanden
+
 <wiki:toc max_depth="2" />
 
-= Administration av SHS-meddelanden =
+# Administration av SHS-meddelanden
 
 SHS-brokerns meddelande-databas med transaktioner har ett tillhörande admingränssnitt där man kan lista, söka och se status och detaljer för enskilda meddelanden.
 
-Beskrivningen av databasens implementation återfinns [ShsImplementationsVy#Meddelandedatabas här].
+Beskrivningen av databasens implementation återfinns [[ShsImplementationsVy#Meddelandedatabas här]].
 
-== Lista ==
+## Lista
 
 En lista med transaktioner för den aktuella databasen:
 
@@ -15,7 +15,7 @@ En lista med transaktioner för den aktuella databasen:
 
 http://wiki.inera-axel.googlecode.com/git/images/screenshot-message-list.png
 
-== Sök ==
+## Sök
 
 Man kan söka på en kombination av kriterier, i det fallet måste alla kriterier vara sanna.
 
@@ -23,7 +23,7 @@ Sökkriteriet måste även matcha exakt, med alla tecken och stora/små bokstäv
 
 http://wiki.inera-axel.googlecode.com/git/images/screenshot-message-search.png
 
-== Detaljer ==
+## Detaljer
 
 För att titta på detaljer om ett meddelande, såsom shs-labeln, status och relaterade meddelanden kan man gå in på ett meddelande.
 

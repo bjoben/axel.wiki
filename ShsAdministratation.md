@@ -1,7 +1,7 @@
-#summary Administration av SHS-tjänster
+
 <wiki:toc max_depth="2" />
 
-= SHS Administration =
+# SHS Administration
 
 Uppläggning av nya SHS-tjänster görs lättast via admin-web-gränssnittet.
 Där lägger man upp:
@@ -12,7 +12,7 @@ Där lägger man upp:
 
 Till det kommer även att man kan behöva konfigurera certifikat för en nyupprättad förbindelse mellan organisationer.
 
-== Produkt ==
+## Produkt
 
 En lista med produktfiler för den aktuella servern.
 
@@ -27,12 +27,12 @@ Ett sätt att importera och exportera produktfiler är via XML-redigeringsvyn.
 http://wiki.inera-axel.googlecode.com/git/images/screenshot-product-edit-xml.png
 
 
-== Överenskommelse ==
+## Överenskommelse
 http://wiki.inera-axel.googlecode.com/git/images/screenshot-agreement-list.png
 
 http://wiki.inera-axel.googlecode.com/git/images/screenshot-agreement-edit.png
 http://wiki.inera-axel.googlecode.com/git/images/screenshot-agreement-edit-xml.png
-== Katalog ==
+## Katalog
 
 Lista alla aktörer i SHS-katalogen:
 http://wiki.inera-axel.googlecode.com/git/images/screenshot-directory-list.png

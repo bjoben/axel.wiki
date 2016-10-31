@@ -1,6 +1,6 @@
 <wiki:toc maxDepth="2" />
 
-= Krav på SHS meddelandet =
+# Krav på SHS meddelandet
 
   * Varje RIV-tjänst mappas till en specifik SHS produkt
   * SHS meddelandet måste specificera *en* "datapart"
@@ -23,8 +23,8 @@ Exempel:
 
 }}}
  
-= Användningsfall =
-== RIV-SHS konvertering ==
+# Användningsfall
+## RIV-SHS konvertering
 
 Övergripande sekvensdiagram för synkrona RIV-SHS-funktionen:
 
@@ -34,7 +34,7 @@ http://wiki.inera-axel.googlecode.com/git/images/RIV-SHS%20Mapping.png
 
 När ett RIV-formatterat SOAP-anrop anländer till bryggan från NTP:
 
- # Mappa SOAPAction (RIV namespace) till ett SHS produktid via mappningstabellen. Se [https://code.google.com/p/inera-axel/wiki/RivShsExempel exempel].
+ # Mappa SOAPAction (RIV namespace) till ett SHS produktid via mappningstabellen. Se [[https://code.google.com/p/inera-axel/wiki/RivShsExempel exempel]].
  # Mappa riv:!LogicalAddress eller addr:To till SHS To-adress.
  # Mappa innehållet i SOAPBody (Tjänstekontraktet) till en SHS datapart och 
  # Konvertera till ett SHS-meddelande och skicka till SHS brokern som en synkron request.
@@ -42,7 +42,7 @@ När ett RIV-formatterat SOAP-anrop anländer till bryggan från NTP:
  # Returnera denna.
 
 
-== SHS-RIV konvertering ==
+## SHS-RIV konvertering
 
 http://wiki.inera-axel.googlecode.com/git/images/SHS-RIV%20Mapping.png
 
