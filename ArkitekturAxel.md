@@ -7,7 +7,7 @@ Projektet består av ett antal olika funktioner och komponenter.
 Dessa komponenter ska kunna paketeras och driftsättas i olika typer av applikationsservrar och integrationsplattformar eftersom man ibland inte vill, eller kan, införa en ny/till integrationsplattform. 
 
 
-Ett mål med detta projekt är att det ska vara lätt att använda dessa komponenter och göra egna, anpassade, integrationer där [SHS], [SSEK] och [RIV].
+Ett mål med detta projekt är att det ska vara lätt att använda dessa komponenter och göra egna, anpassade, integrationer där [[SHS]], [[SSEK]] och [[RIV]] ingår.
 
 
 # Dokumentets delar
