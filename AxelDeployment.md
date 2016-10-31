@@ -6,9 +6,9 @@ Se också [[AxelKonfiguration#Konfiguration_av_FW_och_LB port och endpoint-konfi
 
 ## Minimal installation
 
-http://wiki.inera-axel.googlecode.com/git/images/Deployment%20View.png
+[[/images/Deployment View.png]]
 
 
 ## Rekommenderad installation
 
-http://wiki.inera-axel.googlecode.com/git/images/Deployment%20View%202.png
+[[/images/Deployment View 2.png]]

@@ -9,7 +9,7 @@ Detta gäller även den lilla konfiguration av mappningsinformation som kan/mås
 
 ## Databaser
 
-=== MongoDB ===
+### MongoDB
 Axels databaser i MongoDB är av tre typer som har olika behov av backup:
 
   1. Konfiguration av SHS-tjänster samt RIV/SHS-tjänster uppdateras inte så frekvent och tabellerna/collections är mycket små.
@@ -18,7 +18,7 @@ Axels databaser i MongoDB är av tre typer som har olika behov av backup:
 
 De två sista kategorierina rensas automatiskt enligt ett visst konfigurerat schema av en komponent i SHS-brokern, och är meddelanden dessutom synkrona (momentana) så behövs knappast någon backup av transaktionsdatabasen annat än i spårningsyfte. Är transaktioner däremot asynkrona, rensas dessa inte ut automatiskt och behovet av backup blir desto viktigare.
 
-=== LDAP ===
+### LDAP
 Den nationella LDAP-katalogen hanteras av annan part och den, eventuella, lokala bör enbart vara en ren spegling av den nationella tjänstekatalogen.
 
 Läs mer under:

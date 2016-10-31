@@ -1,18 +1,15 @@
 # Arkitekturella krav
-## Innehåll
-
-<wiki:toc max_depth="2" />
 
 ## Övergripande arkitekturella krav
 
 ## T-boken
 
-[[Tboken Följsamhet mot T-bokens styrande principer]]
+[[Följsamhet mot T-bokens styrande principer|Tboken]]
 
 ## Principer
 
 
-=== Öppenhet ===
+### Öppenhet
 
 Alla delar i lösningen ska utvecklas som öppen källkod med licensen [[https://www.gnu.org/licenses/lgpl.html LGPL]].
 
@@ -21,7 +18,7 @@ Lösningen ska i sin tur baseras på öppen-källkodskomponenter
 Lösningen ska gå att köra på öppna plattformar och operativsystem.
 
 
-=== Plattformsobereonde ===
+### Plattformsobereonde
 
 Projektet består av ett antal olika funktioner och komponenter. Dessa komponenter ska kunna paketeras och driftsättas i olika typer av applikationsservrar och integrationsplattformar eftersom man ibland inte vill, eller kan, införa en ny/till integrationsplattform.
 
