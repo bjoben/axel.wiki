@@ -1,11 +1,9 @@
-#summary One-sentence summary of this page.
-
-= Introduction =
+# Introduction
 
 Add your content here.
 
 
-= Details =
+# Details
 
 Add your content here.  Format your content with:
   * Text in *bold* or _italic_
