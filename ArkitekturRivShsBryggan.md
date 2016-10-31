@@ -5,10 +5,10 @@
 # Dokumentets delar
 
 Dokumentet är indelat i följande delar:
-  * [[RivShsExempel Exempel]] 
-  * [[RivShsArkitekturellaKrav Arkitekturella krav]] 
-  * [[RivShsSystemSamverkan Systemsamverkan]] 
-  * [[RivShsAnvandningsfall Användningsfall]]
-  * [[RivShsLogiskVy Logisk vy]]
-  * [[RivShsImplementationsVy Implementationsvy]]
-  * [[RivShsDeploymentVy Deploymentvy]]
+  * [[Exempel|RivShsExempel]] 
+  * [[Arkitekturella krav|RivShsArkitekturellaKrav]] 
+  * [[Systemsamverkan|RivShsSystemSamverkan]] 
+  * [[Användningsfall|RivShsAnvandningsfall]]
+  * [[Logisk vy|RivShsLogiskVy]]
+  * [[Implementationsvy|RivShsImplementationsVy]]
+  * [[Deploymentvy|RivShsDeploymentVy]]
