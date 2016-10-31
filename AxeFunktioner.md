@@ -10,6 +10,6 @@ De huvudfunktioner som är implementerade hittills är:
   * SHS-komponenter för att att bygga integrationer med SHS-protokollet.
 
 
-[[images/Axel%20Koncept.png]]
+[[images/Axel Koncept.png]]
 
 [[images/Komponenter.png]]
