@@ -39,4 +39,4 @@ Denna tjänst tar även hand om att översätta valda (inkommande) SHS-tjänstea
 
 Här kan man på lite lägre nivå studera Java-maskinens status, minne, trådar och alla installerade komponenter.
 
-Se vidare [[AxelOvervakning Övervakningsbeskrivningen]] för mer information.
+Se vidare [[Övervakningsbeskrivningen|AxelOvervakning]] för mer information.
