@@ -2,7 +2,7 @@
 
 # Deploymentkonfigurationer
 
-Se också [[AxelKonfiguration#Konfiguration_av_FW_och_LB port och endpoint-konfiguration]] och övrig systemsamverkansdokument.
+Se också [[port- och endpoint-konfiguration|AxelKonfiguration#Konfiguration-av-FW-och-LB]] och övrig systemsamverkansdokument.
 
 ## Minimal installation
 

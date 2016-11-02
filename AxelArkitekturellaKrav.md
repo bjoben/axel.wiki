@@ -11,7 +11,7 @@
 
 ### Öppenhet
 
-Alla delar i lösningen ska utvecklas som öppen källkod med licensen [[https://www.gnu.org/licenses/lgpl.html LGPL]].
+Alla delar i lösningen ska utvecklas som öppen källkod med licensen [[LGPL|https://www.gnu.org/licenses/lgpl.html]].
 
 Lösningen ska i sin tur baseras på öppen-källkodskomponenter 
 
