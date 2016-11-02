@@ -23,7 +23,7 @@ Fel från alla subsystem loggas på ERROR-nivån och WARN-nivån bereonde på hu
 
 Generella auditloggar som loggar alla tjänsteanrop på alla interface med trafikdata och innehåll är ännu inte infört. 
 
-=== SHS Broker ===
+### SHS Broker
 SHS-servern loggar sina asynkrona och synkrona meddelandeflöden i en databas för att kunna hantera de asynkrona use-casen i enlighet med SHS-specen. Även de synkrona transaktionerna sparas. 
 
 Felaktiga transaktioner hanteras separat (i samma databas).
@@ -32,7 +32,7 @@ Det finns (snart) även en arkiveringsfunktion som rensar meddelanden efter olik
 
 Se vidare beskrivningen av [[ShsImplementationsVy#Meddelandedatabas meddelandedatabasen]].
 
-=== RIV/SHS-brygga ===
+### RIV/SHS-brygga
 
 Systemloggarna loggar viss information om att anrop görs och i de fall de routas in i SHS så kan man spåra trafiken.
 

@@ -1,21 +1,21 @@
 ## Konfigurera Mongo databasen
 
-=== Replica Sets ===
+### Replica Sets
 
 Mongo databasen rekommenderas att
  
  * sätta upp som [[http://docs.mongodb.org/manual/replication/ replica sets]] i produktionsmiljö.
 
-=== Databas struktur ===
+### Databas struktur
 
 Axel skapar ett antal collections i Mongo databasen. Se beskrivning för [[ShsImplementationsVy#Databaser Axel databasen]].
 
-=== Kopplingen mellan applikation och Mongo databasen ===
+### Kopplingen mellan applikation och Mongo databasen
 
 För beskrivningen av konfiguration av koppling mellan Axel applikationen och Mongo databasen se [[AxelKonfiguration#se.inera.axel.mongodb.cfg här]].
 
 
-=== Indexer ===
+### Indexer
 
 Mongo databasen måste prepareras med
 
@@ -69,7 +69,7 @@ Den skapar följande indexer:
 }
 }}}
 
-=== Dimensionering av connection pool ===
+### Dimensionering av connection pool
 
 Det finns framförallt två URI parametrar som styr hur många samtidiga kopplingar till Mongo databasen är möjlig. 
 

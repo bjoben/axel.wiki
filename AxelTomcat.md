@@ -55,13 +55,13 @@ Axel finns installerad i en testmiljö hos NMT. I denna miljö byggs och install
 
 När Axel byggs skapas det ett distributionspaket anpassat för att använda när man vill installera Axel i en web container. Bygger man Axel från source så är sökvägen till paketet {{{inera-axel/platforms/war/distribution-war/target/axel-war-[[version]].tar.gz}}} och i Maven har paketet groupId {{{se.inera.axel.war}}} och artifactId {{{distribution-war}}}. 
 
-=== /bin ===
+### /bin
 
 Innehåller körbara skript.
 
  * {{{shs}}} - skript för att köra Axels SHS-kommandoradsklient
 
-=== /docs ===
+### /docs
 
 Innehåller information och konfigurationsfiler för Mongodatabasen och Axels LDAP-katalog.
 
@@ -79,7 +79,7 @@ Innehåller information och konfigurationsfiler för Mongodatabasen och Axels LD
  * {{{createIndexes.js}}} - Skript för att skapa upp index i Axels mongodatabas
  * {{{createIndexes.sh}}} - Körbart skript som exekverar {{{createIndexes.js}}} i utpekad Mongodatabas 
 
-=== /webapps ===
+### /webapps
 
  * {{{shs-broker-[[version]].war}}} - SHS-brokern inklusive administrationsgränssnitt
  * {{{riv-shs-[[version]].war}}} - RIV/SHS-bryggan inklusive administrationsgränssnitt

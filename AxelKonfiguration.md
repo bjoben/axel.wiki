@@ -25,7 +25,7 @@ Se dessa dokument för mer information om vilka kopplingar som kan vara aktuella
 
 Axel registrerar ett antal Http endpoints i den container som Axel är deployad i. Det görs genom att en !CamelHttpTransportServlet registreras. Det innebär att servleten i Tomcat är registrerad i Tomcats Web Container och i Karaf är den registrerad i den embeddade Jetty instansen. I Karaf är servleten registrerad med url pattern {{{/axel/*}}} och i Tomcat är den registrerad med url pattern {{{/*}}} under respektive war fils context root.
 
-=== SHS Broker ===
+### SHS Broker
 
 || *Http Endpoint* || *Beskrivning* || *Standardvärde Axel Karaf* || *Standardvärde Axel Tomcat* ||
 || Receive Service Endpoint || Den endpoint där Axel tar emot SHS meddelanden både från andra SHS noder och från interna SHS klienter. En externt åtkomlig adress till denna endpoint ska registreras som adress i den pulibka SHS-katalogen. || {{{http://[[server]]:8181/axel/shs/rs}}} || {{{http://[[server]]/[[shs-broker-war-ctx-root]]/rs}}} ||
@@ -34,13 +34,13 @@ Axel registrerar ett antal Http endpoints i den container som Axel är deployad 
 || Axel !WebConsole || Axels administrationsgränssnitt || {{{http://[[server]]:8181/axel/admin}}} || Ej tillämpligt ||
 || Axel SHS Broker !WebConsole || Administrationsgränssnittet för SHS brokern || Ej tillämplig || {{{http://[[server]]/[[shs-broker-war-ctx-root]]/}}} ||
 
-=== RIV/SHS Bridge ===
+### RIV/SHS Bridge
 
 || *Http Endpoint* || *Beskrivning* || *Standardvärde Axel Karaf* || *Standardvärde Axel Tomcat* ||
 || RIV/SHS RIV in endpoint || Den endpoint där Axel tar emot meddelanden i RIV format som ska vidarebefordras till en SHS mottagare. || {{{http://[[server]]:8181/axel/riv}}} || {{{http://[[server]]/[[riv-shs-war-ctx-root]]/riv}}} ||
 || Axel RIV/SHS Bridge !WebConsole || Administrationsgränssnittet för RIV/SHS bryggan. För mer information kring användandet se [[RivShsServiceAdministration här]]. ||  {{{http://[[server]]:8181/axel/admin}}} || {{{http://[[server]]/[[riv-shs-war-ctx-root]]/}}} ||
 
-=== RIV/SSEK Bridge ===
+### RIV/SSEK Bridge
 
 || *Http Endpoint* || *Beskrivning* || *Standardvärde Axel Karaf* || *Standardvärde Axel Tomcat* ||
 || RIV/SSEK RIV in endpoint || Den endpoint där Axel tar emot meddelanden i RIV format som ska vidarebefordras till en SSEK mottagare. ||  {{{http://[[server]]:8181/axel/riv2ssek}}} || {{{http://[[server]]/[[riv-ssek-war-ctx-root]]/riv2ssek}}} ||
@@ -48,7 +48,7 @@ Axel registrerar ett antal Http endpoints i den container som Axel är deployad 
 
 ## Konfigurationsfiler
 
-=== SHS Broker ===
+### SHS Broker
 
 ==== `healthChecks.yaml` ====
 
@@ -180,7 +180,7 @@ Denna fil innehåller bl.a denna ldap-cache-konfiguration:
     />
 }}}
 
-=== RIV/SHS Bridge === 
+### RIV/SHS Bridge ### 
 
 ==== `se.inera.axel.riv.shs.cfg` ====
 
@@ -198,7 +198,7 @@ Här ligger inställningar för RIV/SHS-bryggan.
 || trustStoreParameters.type || Specificerar typ av key store som pekas ut av `trustStoreParameters.resource` || pkcs12<br/>jks<br/>jceks ||
 || trustStoreParameters.password || Lösenordet till key storen som pekas ut av `trustStoreParameters.resource` || mySecret ||
 
-=== SHS kommandoradsklient ===
+### SHS kommandoradsklient
 
 ==== `shs-cmdline.properties` ====
 

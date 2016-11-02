@@ -21,12 +21,12 @@ För tillfället finns det Java-klient som kan användas i valfri java applikati
 
 ## Komponentdiagram
 
-=== JEE ===
+### JEE
 Komponenterna här representerade som WAR-filer:
 
 http://wiki.inera-axel.googlecode.com/git/images/Axel%20Tomcat.png
 
-=== OSGi ===
+### OSGi
 
 I en OSGi-baserad lösning är del-komponenterna mer synliga.
 

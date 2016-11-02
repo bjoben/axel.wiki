@@ -186,7 +186,7 @@ bash$
 
 Med fetch-kommandot listar man tillgängliga meddelanden, samt hämtar dessa från SHS-servern.
 
-=== lista meddelanden ===
+### lista meddelanden
 Exempel på att lista meddelanden till oss med orgnr 0000000000 filtrerat på ett speciellt _produktId_ :
 {{{
 bash$ bin/shs fetch -l -p 00000000-0000-0000-0000-000000000000 -t 0000000000 
@@ -203,7 +203,7 @@ bash$
 Svaret kommer i form av XML enligt SHS-specens !DeliveryService-format.
 
 
-=== hämta meddelande ===
+### hämta meddelande
 Exempel på att hämta ett meddelande baserat på _txId_ som vi fick fram vid listningen:
 {{{
 bash$ bin/shs fetch -t 0000000000 -i 5f65f0f4-89ae-489b-8141-4e2b25c37db9

@@ -14,19 +14,19 @@ För att sätta upp en kommunikation mot en annan parts SHS-tjänst krävs:
 
 ## Produkt
 
-=== Lista ===
+### Lista
 
 En lista med produktfiler för den aktuella servern.
 
 http://wiki.inera-axel.googlecode.com/git/images/screenshot-product-list.png
 
-=== Redigera ===
+### Redigera
 
 Man kan redigera och skapa nya produktfiler antingen genom formulärvyn eller XML-vyn. 
 
 http://wiki.inera-axel.googlecode.com/git/images/screenshot-product-edit.png
 
-=== Importera/Exportera ===
+### Importera/Exportera
 
 Ett sätt att importera och exportera produktfiler är via XML-redigeringsvyn.
 

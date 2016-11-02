@@ -32,20 +32,20 @@ sudo openssl pkcs12 -export -in axel-test-server.crt -inkey axel-test-server.key
 
 ## Skapa en java keystore (jks) och lägg in det egna CA-certifkatet som trusted
 
-=== Skapa en tom java keystore ===
+### Skapa en tom java keystore
 
 {{{
 keytool -genkey -alias dummy -keystore axel-test-server.jks
 keytool -delete -alias dummy -keystore axel-test-server.jks
 }}}
 
-=== Importera pkcs12 nycklar i keystoren ===
+### Importera pkcs12 nycklar i keystoren
 
 {{{
 keytool -v -importkeystore -srckeystore axel-test-server.p12 -srcstoretype PKCS12 -destkeystore axel-test-server.jks -deststoretype JKS
 }}}
 
-=== Importera CA-certifkatet i keystoren ===
+### Importera CA-certifkatet i keystoren
 
 {{{
 keytool -importcert -alias ca_crt -keypass password -file ca.crt -keystore axel-test-server.jks -storepass password

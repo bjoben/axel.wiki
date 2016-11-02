@@ -143,7 +143,7 @@ I denna implementation används [[http://projects.spring.io/spring-data-mongodb/
 
 http://wiki.inera-axel.googlecode.com/git/images/messagestore2.png
 
-=== shs-messagelog-mongodb ===
+### shs-messagelog-mongodb
 
 
 !MessageLog-databasen består i MongoDB av en collection vid namn _shsMessageEntry_ där shs-labeln ingår 
@@ -209,12 +209,12 @@ i sin helhet som ett underdokument enligt förljande format:
 
 }}}
 
-=== shs-messagestore-mongodb ===
+### shs-messagestore-mongodb
 MongoDB-versionen av !MessageStore-databasen är implementerad ovanpå [[http://docs.mongodb.org/manual/core/gridfs/ GridFS]] som är
 en variant att lagra godtyckligt stora filer via MongoDB-tekniken varvid man har möjligheten att utnyttja MongoDBs replica-funktioner t.ex.
 Filerna sparas med filnamn satt till SHS-meddelandets _txId_ och kan även hanteras med verktyget _mongofiles_ som följer med MongoDB.
 
-=== shs-messagestore-file ===
+### shs-messagestore-file
 File-implementationen använder vanlig java blocking I/O och kan vara att föredra om man vill ha bättre prestanda än GridFS-implementationen,
 eller föredrar att lagra sina filer i ett vanligt filsystem.
 
@@ -225,7 +225,7 @@ Agreementfilerna lagras som strukturerade dokument i MongoDB-databasen.
 
 http://wiki.inera-axel.googlecode.com/git/images/agreement.png
 
-=== shs-agreement-mongodb ===
+### shs-agreement-mongodb
 
 Agreement-strukturen, _mongoShsAgreement_, ser ut så här:
 
@@ -286,7 +286,7 @@ Produktfilerna lagras som strukturerade dokument i MongoDB-databasen.
 
 http://wiki.inera-axel.googlecode.com/git/images/product.png
 
-=== shs-product-mongodb ===
+### shs-product-mongodb
 
 Produkt-strukturen, _mongoShsProduct_, ser ut så här:
 
@@ -320,7 +320,7 @@ Produkt-strukturen, _mongoShsProduct_, ser ut så här:
 
 ## Tjänstekatalog
 
-=== shs-directory-ldap ===
+### shs-directory-ldap
 
 Denna komponent utgör access-lagret för SHS katalogtjänst genom LDAP-protokollet m.h.a. spring-ldap.
 

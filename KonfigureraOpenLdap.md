@@ -12,7 +12,7 @@ Man kan konfigurera upp till 3 olika LDAP-servrar med olika URL:ar till respekti
 
 Läs även i [[ShsImplementationsVy#shs-directory-ldap implementationsdokumentationen]].
 
-=== Konfigurera Lokal LDAP för SHS ===
+### Konfigurera Lokal LDAP för SHS
 
 Ldap-servern måste vara LDAPv3-kompatibel och prepareras med
 

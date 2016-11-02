@@ -78,7 +78,7 @@ för att specificera värden som Camel-headers som kommer att sättas i SHS-medd
 
 # Exempel # 
 
-=== Asynkront flöde: fil till shs ===
+### Asynkront flöde: fil till shs
 
 Ett exempel på ett Camel-flöde som plockar upp filer från en specifik katalog och skickar
 iväg dessa som asynkrona SHS-meddelanden till en mottagare som mappas via en mappningstjänst.
@@ -111,7 +111,7 @@ public class ExampleRouteBuilder extends RouteBuilder {
 }}}
 
 
-=== synkron plugin ===
+### synkron plugin
 
 Ett exempel på en synkron adapter som tar emot ett SHS-meddelande på en camel-endpoint, gör om det till camel-format, sätter om innehållet i meddelandet, konverterar om det till ett SHS-meddelande (svaret) och returnerar det till den som anropar endpointen.
 

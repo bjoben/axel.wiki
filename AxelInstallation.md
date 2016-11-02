@@ -1,16 +1,10 @@
 
-
-## Innehåll
-<wiki:toc max_depth="2" />
-
-Det finns för närvarande ingen officiell release av Inera Axel, så man måste hämta ut källkoden och bygga releasen själv!
-
 ## Förberedelser
 
-Bestäm först den övergripande [[AxelDeployment deploymentkonfigurationen]].
+Bestäm först den övergripande [[deploymentkonfigurationen|AxelDeployment]].
 Sedan behövs följande förberedas:
 
-=== Programvaror ===
+### Programvaror
 Dessa programvaror krävs för att hämta och bygga Axel:
  * Git - 1.7 eller högre
  * Java - Helst JDK 7 eller bättre
@@ -28,13 +22,13 @@ Själva Axel kan köras i någon Java applikationsserver/container av följande 
 
 Observera att vi bara testat med dessa varianter. Självklart borde det fungera i andra kompatibla containers.
 
-=== SHS ===
+### SHS
 
 För SHS-kommunikation krävs även:
  * En serverlegitimation (SSL-certifikat) utfärdat av [[https://eid.steria.se/Bestallning/ Steria]]
  * Uppläggning i den nationella SHS LDAP-katalogen.
 
-=== RIV ===
+### RIV
 För RIV/SHS-kommunikation krävs ett annat certifikat ([[http://www.inera.se/TJANSTER--PROJEKT/SITHS/ SITHS]]) för att kommunicera med aktuell RIV-endpoint.
 
 
@@ -46,7 +40,7 @@ Om man vill bygga Axel själv, eller inte har tillgång till de färdigbyggda pa
 # git clone https://code.google.com/p/inera-axel/
 }}}
 
-=== Bygg ===
+### Bygg
 
 {{{
 # cd inera-axel
