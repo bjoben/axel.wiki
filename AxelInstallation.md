@@ -37,14 +37,14 @@ Om man vill bygga Axel själv, eller inte har tillgång till de färdigbyggda pa
 är det fritt fram att hämta källkoden från Git-repot:
 
 ```
-\# git clone https://code.google.com/p/inera-axel/
+git clone https://code.google.com/p/inera-axel/
 ```
 
 ### Bygg
 
 ```
-\# cd inera-axel
-\# mvn clean install
+cd inera-axel
+mvn clean install
 ```
 
 
@@ -52,10 +52,10 @@ Förutom att alla komponenter nu finns i det lokala maven-repot så är några f
 
 
   * För Apache Karaf
-    * inera-axel/platforms/karaf/distribution/target/axel-1.0-SNAPSHOT.tar.gz
+    * inera-axel/platforms/karaf/distribution/target/axel-2.0-SNAPSHOT.tar.gz
     * inera-axel/platforms/karaf/features/target/classes/features.xml
   * För Apache Tomcat
-    * inera-axel/platforms/war/distribution-war/target/axel-war-1.0-SNAPSHOT.tar.gz
+    * inera-axel/platforms/war/distribution-war/target/axel-war-2.0-SNAPSHOT.tar.gz
 
 
 ## Installera
