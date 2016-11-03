@@ -27,7 +27,7 @@ Index initialiseringsskript ligger här:
 
 Den skapar följande indexer:
 
-{{{
+```
 > db.shsMessageEntry.stats(1024 * 1024)
 {
         "ns" : "axel.shsMessageEntry",
@@ -67,7 +67,7 @@ Den skapar följande indexer:
         },
         "ok" : 1
 }
-}}}
+```
 
 ### Dimensionering av connection pool
 

@@ -8,7 +8,7 @@
   * Content-Type för dataparten sätts till *application/soap+xml*
 
 Exempel:
-{{{
+```
 
 <?xml version="1.0" encoding="ISO-8859-1" standalone="yes"?>
 <!DOCTYPE shs.product SYSTEM "shs-product-type-1.2.dtd">
@@ -21,7 +21,7 @@ Exempel:
 </shs.product>
 
 
-}}}
+```
  
 # Användningsfall
 ## RIV-SHS konvertering

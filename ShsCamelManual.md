@@ -14,7 +14,7 @@ Dessa konverterare och protokolladaptrar bygger vidare på [[ShsImplementationsV
 
 För att använda dessa komponenter behövs:
 
-{{{
+```
 <dependency>
     <groupId>se.inera.axel</groupId>
     <artifactId>shs-camel</artifactId>
@@ -26,7 +26,7 @@ För att använda dessa komponenter behövs:
     <artifactId>shs-protocol</artifactId>
     <version>${axel.version}</version>
 </dependency>
-}}}
+```
 
 # Javadoc
 
@@ -47,7 +47,7 @@ I huvudsak finns i dagsläget dessa klasser som kan användas i ett camel contex
 
 Javaklassen _se.inera.axel.shs.processor.ShsHeaders_ innehåller header-konstanter som kan användas
 för att specificera värden som Camel-headers som kommer att sättas i SHS-meddelandets _label_ och _dataparter_:
-{{{
+```
 	public static final String FROM # "ShsLabelFrom";
 	public static final String TO # "ShsLabelTo";
 	public static final String PRODUCT_ID # "ShsLabelProductId";
@@ -74,7 +74,7 @@ för att specificera värden som Camel-headers som kommer att sättas i SHS-medd
 	public static final String DATAPART_CONTENTLENGTH # "ShsDataPartContentLength";
 	public static final String DATAPART_TRANSFERENCODING # "ShsDataPartTransferEncoding";
 
-}}}
+```
 
 # Exempel # 
 
@@ -83,7 +83,7 @@ för att specificera värden som Camel-headers som kommer att sättas i SHS-medd
 Ett exempel på ett Camel-flöde som plockar upp filer från en specifik katalog och skickar
 iväg dessa som asynkrona SHS-meddelanden till en mottagare som mappas via en mappningstjänst.
 
-{{{
+```
 public class ExampleRouteBuilder extends RouteBuilder {
 
     @Override
@@ -108,14 +108,14 @@ public class ExampleRouteBuilder extends RouteBuilder {
         .log("Sent message with txId=${body} to ${in.header.ShsLabelTo}");
     }
 }
-}}}
+```
 
 
 ### synkron plugin
 
 Ett exempel på en synkron adapter som tar emot ett SHS-meddelande på en camel-endpoint, gör om det till camel-format, sätter om innehållet i meddelandet, konverterar om det till ett SHS-meddelande (svaret) och returnerar det till den som anropar endpointen.
 
-{{{
+```
 <blueprint xmlns="http://www.osgi.org/xmlns/blueprint/v1.0.0" default-activation="lazy">
 
     <camelContext xmlns="http://camel.apache.org/schema/blueprint" id="shs-ping" managementNamePattern="#name#">
@@ -155,7 +155,7 @@ Ett exempel på en synkron adapter som tar emot ett SHS-meddelande på en camel-
     </service>
 
 </blueprint>
-}}}
+```
 
 Just denna Blueprint XML-snutt kan läggas i en egen fil i [[AxelKarafManual#Konfigurera deploy-katalog]], eller läggas in i en annan OSGi-bundle tillsammans med annan logik.
 

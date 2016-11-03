@@ -101,7 +101,7 @@ Använder inga JMS-köer i dagsläget.
 || *MBean* || *Operation* || *Beskrivning* ||
 || se.inera.axel:type=!ShsNode,service=Health ||  || En MBean utvecklad efter [[http://hawt.io/plugins/health/ Hawtio Health MBean konvention]].  ||
 || || health || Returnerar Axels hälsostatus i ett JMX kompatibelt format läsbart från alla JMX klienter. ||
-|| || healthList || Returnerar Axels hälsostatus som en {{{List<HealthStatus>}}} som passar bra för verktyg som Jolokia som omvandlar resultatet till JSON. ||
+|| || healthList || Returnerar Axels hälsostatus som en ```List<HealthStatus>``` som passar bra för verktyg som Jolokia som omvandlar resultatet till JSON. ||
 
 ===== JVM =====
 

@@ -17,13 +17,13 @@ Axel är speciellt anpassad för att användas tillsammans med en [[http://karaf
  # döp om etc/jre.properties.cxf till etc/jre.properties
  # Konfigurera, se [[AxelKarafManual#Konfigurera nedan]]
  # Starta sedan med:
-{{{
+```
 $ apache-karaf-2.3.3/bin/karaf start
-}}}
+```
  # Installera någon av [[AxelKarafManual#Features features]] som beskrivs i feature-filen.
-{{{
+```
 axel> features:install shs-riv
-}}}
+```
 
 Det kommandot installerar [[RivShsBridge RIV SHS Bryggan]] och dess adminkonsoll.
 
@@ -35,20 +35,20 @@ Det enklaste sättet att installera en Axel-server är att använda den redan f�
   # Se under rubriken Förbedelser i QuickStart.
   # Hämta filen `axel-1.0-SNAPSHOT.tar.gz`
   # Packa upp filen på lämpligt ställe.
-{{{
+```
 $ tar xvfz axel-1.0-SNAPSHOT.tar.gz -C /opt
-}}}
+```
   # Konfigurera, se [[AxelKarafManual#Konfigurera nedan]]
   # Starta sedan med:
-{{{
+```
 $ /opt/axel-1.0-SNAPSHOT/bin/axel start
-}}}
+```
   # Några [[AxelKarafManual#Features features]] är redan installerade och startade.
 
 ## Features
 Exempel på några KarafFeatures som utgör funktionerna i Axel.
 
-{{{
+```
 axel>feature:list|grep axel
 [[installed  ]] [[1.0-SNAPSHOT   ]] riv-ping                              axel-1.0-SNAPSHOT         
 [[installed  ]] [[1.0.4.RELEASE  ]] spring-data-mongo                     axel-1.0-SNAPSHOT         
@@ -59,7 +59,7 @@ axel>feature:list|grep axel
 [[installed  ]] [[1.0-SNAPSHOT   ]] shs-webconsole                        axel-1.0-SNAPSHOT         
 [[installed  ]] [[1.0-SNAPSHOT   ]] shs-riv                               axel-1.0-SNAPSHOT         
 
-}}}
+```
 
 
 ## Konfigurera

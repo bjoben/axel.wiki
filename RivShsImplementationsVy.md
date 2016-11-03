@@ -14,7 +14,7 @@ http://wiki.inera-axel.googlecode.com/git/images/RIV-SHS%20Webconsole.png
 
 Mappningsdatabasen består av en MongoDB-collection vid namn _rivShsServiceMapping_ som har strukturen:
 
-{{{
+```
 {
 	"_id" : ObjectId("53020b6f52de4c117671489f"),
 	"_class" : "se.inera.axel.riv.RivShsServiceMapping",
@@ -22,7 +22,7 @@ Mappningsdatabasen består av en MongoDB-collection vid namn _rivShsServiceMappi
 	"shsProductId" : "00000000-0000-0000-0000-000000000001",
 	"rivServiceEndpoint" : "http://localhost:9003/CamelContext/Ping"
 }
-}}}
+```
 
 Denna databas hanteras genom en spring-data-mongo-instansierad !RivShsServiceMappingRepository-javaböna i riv-shs-bridge.
 

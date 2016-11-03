@@ -29,7 +29,7 @@ Klienten konfigureras med property-filer i etc-katalogen och beskrivs närmare [
 
 Scriptet _bin/shs_ startar klienten som ligger i _lib/bin/shs-cmdline.jar_ och tar som argument ett _kommando_ och några _kommando argument_ beroende på kommando:
 
-{{{
+```
 bash$ bin/shs
 Usage: shs [[options]] [[command]] [[command options]]
   Options:
@@ -40,7 +40,7 @@ Usage: shs [[options]] [[command]] [[command options]]
  ...
  ...
 bash$
-}}}
+```
 
 De kommandon som finns är:
 
@@ -52,16 +52,16 @@ De kommandon som finns är:
 ## send
 
 Exempel på att skicka ett meddelande till den lokala SHS-servern med orgnr 0000000000:
-{{{
+```
 bash$ bin/shs send -p 00000000-0000-0000-0000-000000000000 -t 0000000000 -f 0000000000 -in etc/shs-cmdline.properties 
 5f65f0f4-89ae-489b-8141-4e2b25c37db9
 bash$
-}}}
+```
 
 Svaret som ska komma tillbaka är _txId_ för transaktionen.
 
 Alla kommando-argument får man fram om man skriver:
-{{{
+```
 bash$ bin/shs --help send 
 Sends an asynchronous message to an SHS Server
 Usage: send [[options]]
@@ -114,20 +114,20 @@ Usage: send [[options]]
 
 bash$ 
 
-}}}
+```
 
 ## request
 
 Exempel på att skicka en "ping"-förfrågan till den oss själv med orgnr 0000000000:
-{{{
+```
 bash$ bin/shs request -p 00000000-0000-0000-0000-000000000000 -t 0000000000 -f 0000000000 -in etc/shs-cmdline.properties 
 I'm completely operational, and all my circuits are functioning perfectly.
 bash$ 
-}}}
+```
 I det här fallet svarar ping-pluginen att allting fungerar som ska.
 
 Alla kommando-argument får man fram om man skriver:
-{{{
+```
 bash$ bin/shs --help request
 Sends a synchronous request to an SHS Server and  writes the response to a file
 Usage: request [[options]]
@@ -180,7 +180,7 @@ Usage: request [[options]]
        DataPart transfer encoding
        Default: BASE64
 bash$
-}}}
+```
 
 ## fetch
 
@@ -188,7 +188,7 @@ Med fetch-kommandot listar man tillgängliga meddelanden, samt hämtar dessa fr�
 
 ### lista meddelanden
 Exempel på att lista meddelanden till oss med orgnr 0000000000 filtrerat på ett speciellt _produktId_ :
-{{{
+```
 bash$ bin/shs fetch -l -p 00000000-0000-0000-0000-000000000000 -t 0000000000 
 <?xml version="1.0" encoding="ISO-8859-1" standalone="yes"?>
 <!DOCTYPE shs.message-list SYSTEM "shs-message-list-1.2.01.dtd">
@@ -198,30 +198,30 @@ bash$ bin/shs fetch -l -p 00000000-0000-0000-0000-000000000000 -t 0000000000
     </message>
 </shs.message-list>
 bash$
-}}}
+```
 
 Svaret kommer i form av XML enligt SHS-specens !DeliveryService-format.
 
 
 ### hämta meddelande
 Exempel på att hämta ett meddelande baserat på _txId_ som vi fick fram vid listningen:
-{{{
+```
 bash$ bin/shs fetch -t 0000000000 -i 5f65f0f4-89ae-489b-8141-4e2b25c37db9
 bash$
-}}}
+```
 
 Om allt gick bra, får vi inget direkt svar från kommandot, utan filen (eller filerna) har hämtats, packats upp och lagts i katalogen _target/shscmdline/_:
 
-{{{
+```
 bash$ ls -l target/shscmdline/
 total 8
 -rw-r--r-- 1 bjorn bjorn  343 Feb 17 11:29 5f65f0f4-89ae-489b-8141-4e2b25c37db9-0
 -rw-r--r-- 1 bjorn bjorn 1028 Feb 17 11:29 5f65f0f4-89ae-489b-8141-4e2b25c37db9-label
 bash$  
-}}}
+```
 
 Alla kommando-argument får man fram om man skriver:
-{{{
+```
 bash$ bin/shs --help fetch
 Fetches a list of available messages from an SHS Server
 Usage: fetch [[options]]
@@ -268,4 +268,4 @@ Usage: fetch [[options]]
 
 bash$
 
-}}}
+```

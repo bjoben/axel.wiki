@@ -1,31 +1,27 @@
 
-
-
-<wiki:toc maxDepth="2" />
-
 # Komponenter
 
 ## shs-receiveservice
 
-Komponenten 'shs-receiveservice' är den styrande komponenten som tar emot meddelandet och styr flödet.
+Komponenten `shs-receiveservice` är den styrande komponenten som tar emot meddelandet och styr flödet.
 
-http://wiki.inera-axel.googlecode.com/git/images/shs-receiveservice.png
+![](images/shs-receiveservice.png)
 
 Sekvensdiagram på mottagning och routning av ett asynkront shs-meddelande. 
 
-http://wiki.inera-axel.googlecode.com/git/images/shs-receiveservice-asynch-seq-1a.png
+![](images/shs-receiveservice-asynch-seq-1a.png)
 
 
 
 ## shs-deliveryservice
 
-http://wiki.inera-axel.googlecode.com/git/images/shs-deliveryservice.png
+![](images/shs-deliveryservice.png)
 
 Sekvensdiagram på listning och hämtning av inlämnade meddelanden.
 
-Komponenten 'shs-deliveryservice' är den styrande komponenten som tar emot anrop av affärssystem eller adaptrar.
+Komponenten `shs-deliveryservice` är den styrande komponenten som tar emot anrop av affärssystem eller adaptrar.
 
-http://wiki.inera-axel.googlecode.com/git/images/shs-deliveryservice-sequence.png
+![](images/shs-deliveryservice-sequence.png)
 
 ## shs-router
 
@@ -33,18 +29,18 @@ Innehåller logik för att slå upp externa och interna mottagare, samt synkrona
 
 För externa mottagare slås HTTP-adress upp i katalogtjänsten.
 
-http://wiki.inera-axel.googlecode.com/git/images/routing.png
+![](images/routing.png)
 
 Lokala synkrona mottagare, även kallade _pluginer_, hanteras genom att servern (genom denna komponent) håller reda på vilka pluginer som är registrerade genom ett s.k. whiteboard-pattern:
 
-http://wiki.inera-axel.googlecode.com/git/images/Axel%20Plugin%20system.png
+![](images/Axel%20Plugin%20system.png)
 
 Router-implementationen plockar upp och håller reda på alla exponerade interface av typen _!ShsPluginRegistration_ och frågar respektive plugin om de är intresserade av ett meddelande genom att skicka in SHS-labeln till _getEndpointUri(!ShsLabel label)_-metoden. Den första plugin i listan som svarar med ett icke-null får meddelandet skickat till sig på den URL den har svarat med.
 
 I en OSGi-container kan dessa pluginer registrera och avregistrera sig dynamiskt genom att utnyttja OSGi-service-tänket som vilken OSGi-bundle som helst, men i t.ex. en WAR-fil måste pluginen f.n. registreras i Spring-contextet genom att en spring-fil och alla dess ingående java-klasser måste finnas med i classpath eller i den speciella deploy-katalog för Axel. Se även under Tomcat i dokumentet AxelIntegrationsUtveckling.
 
 Exempel som använder en plugin-registration enligt ovan:
-{{{
+```
 <beans xmlns="http://www.springframework.org/schema/beans"
        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
        xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
@@ -60,7 +56,7 @@ Exempel som använder en plugin-registration enligt ovan:
     </bean>
 
 </beans>
-}}}
+```
 
 Den här metoden får ses lite som en temporär lösning då en bättre metod att routa och registrera integrationer måste tas fram.
 
@@ -72,7 +68,7 @@ Syftet är bland annat att begränsa storleken på databasen, rensa bort meddela
 
 Jobben är schedulerade m.h.a quartz i ett camel-context i denna komponent. Dessa jobb anropar sedan tjänster i shs messagelog-komponenten.
 
-Se även [[AxelKonfiguration#se.inera.axel.shs.broker.cfg konfigurationsfilen]] och [[AxelOvervakning#shs-scheduler övervakningspunkterna]] för denna komponent.
+Se även [[konfigurationsfilen|AxelKonfiguration#se.inera.axel.shs.broker.cfg]] och [[AxelOvervakning#shs-scheduler övervakningspunkterna]] för denna komponent.
 
 
 ## shs-cmdline
@@ -149,7 +145,7 @@ http://wiki.inera-axel.googlecode.com/git/images/messagestore2.png
 !MessageLog-databasen består i MongoDB av en collection vid namn _shsMessageEntry_ där shs-labeln ingår 
 i sin helhet som ett underdokument enligt förljande format:
 
-{{{
+```
 
 {
 	"_id" : "42b2f77f-b896-4a6c-b612-d99880f6e81c",
@@ -207,7 +203,7 @@ i sin helhet som ett underdokument enligt förljande format:
 	"acknowledged" : false
 }
 
-}}}
+```
 
 ### shs-messagestore-mongodb
 MongoDB-versionen av !MessageStore-databasen är implementerad ovanpå [[http://docs.mongodb.org/manual/core/gridfs/ GridFS]] som är
@@ -229,7 +225,7 @@ http://wiki.inera-axel.googlecode.com/git/images/agreement.png
 
 Agreement-strukturen, _mongoShsAgreement_, ser ut så här:
 
-{{{
+```
 {
 	"_id" : "ce232c02-ab8e-47df-859f-e5cdd9b6f708",
 	"_class" : "se.inera.axel.shs.broker.agreement.mongo.model.MongoShsAgreement",
@@ -278,7 +274,7 @@ Agreement-strukturen, _mongoShsAgreement_, ser ut så här:
 		}
 	}
 }
-}}}
+```
 
 ## Produkter
 
@@ -290,7 +286,7 @@ http://wiki.inera-axel.googlecode.com/git/images/product.png
 
 Produkt-strukturen, _mongoShsProduct_, ser ut så här:
 
-{{{
+```
 {
 	"_id" : "00000000-0000-0000-0000-000000000005",
 	"_class" : "se.inera.axel.shs.broker.product.mongo.model.MongoShsProduct",
@@ -315,7 +311,7 @@ Produkt-strukturen, _mongoShsProduct_, ser ut så här:
 	]],
 	"description" : "Testprodukt5"
 }
-}}}
+```
 
 
 ## Tjänstekatalog

@@ -33,7 +33,7 @@ med värdena för _productId_ och _endpointUri_ anpassade för den aktuella inst
 (Detta gäller bara åt hållet från SHS till RIV).
 
 ${axl.home}/deploy/rivshs-plugin-context.xml:
-{{{
+```
 <beans xmlns="http://www.springframework.org/schema/beans"
        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
        xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
@@ -49,6 +49,6 @@ ${axl.home}/deploy/rivshs-plugin-context.xml:
     </bean>
 
 </beans>
-}}}
+```
 
 Läs mer på [[ShsImplementationsVy#shs-router shs-router]].
