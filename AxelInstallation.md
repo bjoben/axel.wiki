@@ -37,7 +37,7 @@ Om man vill bygga Axel själv, eller inte har tillgång till de färdigbyggda pa
 är det fritt fram att hämta källkoden från Git-repot:
 
 ```
-git clone https://code.google.com/p/inera-axel/
+git clone https://github.com/Predictly/axel.git
 ```
 
 ### Bygg
