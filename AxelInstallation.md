@@ -7,14 +7,14 @@ Sedan behövs följande förberedas:
 ### Programvaror
 Dessa programvaror krävs för att hämta och bygga Axel:
  * Git - 1.7 eller högre
- * Java - Helst JDK 7 eller bättre
- * Maven - Version 3 eller högre.
+ * Java - JDK 7 eller 8
+ * Maven - Version 3.x
 
 För att köra systemtesterna med Fitnesse krävs en korrekt uppsatt testmiljö, vilket inte beskrivs här (ännu).
 
-För att köra och använda Axel (servernn) behövs sedan även:
- * MongoDB - v2.0.4 eller bättre (Se KonfigureraMongoDb)
- * OpenLDAP - Senaste versionen. (Se KonfigureraOpenLdap) eller annan LDAPv3-kompatibel katalogtjänst.
+För att köra och använda Axel (servern) behövs sedan även:
+ * MongoDB - v2.0.4 eller bättre (Se [[KonfigureraMongoDb]])
+ * OpenLDAP - Senaste versionen. (Se [[KonfigureraOpenLdap]]) eller annan LDAPv3-kompatibel katalogtjänst.
 
 Själva Axel kan köras i någon Java applikationsserver/container av följande slag:
  * Apache Karaf - v2.3.3
@@ -25,27 +25,27 @@ Observera att vi bara testat med dessa varianter. Självklart borde det fungera 
 ### SHS
 
 För SHS-kommunikation krävs även:
- * En serverlegitimation (SSL-certifikat) utfärdat av [[https://eid.steria.se/Bestallning/ Steria]]
+ * En serverlegitimation (SSL-certifikat) utfärdat av [[Steria|https://eid.steria.se/Bestallning/]]
  * Uppläggning i den nationella SHS LDAP-katalogen.
 
 ### RIV
-För RIV/SHS-kommunikation krävs ett annat certifikat ([[http://www.inera.se/TJANSTER--PROJEKT/SITHS/ SITHS]]) för att kommunicera med aktuell RIV-endpoint.
+För RIV/SHS-kommunikation krävs ett annat certifikat ([[SITHS|http://www.inera.se/TJANSTER--PROJEKT/SITHS/]]) för att kommunicera med aktuell RIV-endpoint.
 
 
 ## Källkod
 Om man vill bygga Axel själv, eller inte har tillgång till de färdigbyggda paketeringarna,
 är det fritt fram att hämta källkoden från Git-repot:
 
-{{{
+`
 # git clone https://code.google.com/p/inera-axel/
-}}}
+`
 
 ### Bygg
 
-{{{
+`
 # cd inera-axel
 # mvn clean install
-}}}
+`
 
 
 Förutom att alla komponenter nu finns i det lokala maven-repot så är några färdiga, installerbara och körbara artefakter byggda.
@@ -63,15 +63,16 @@ Förutom att alla komponenter nu finns i det lokala maven-repot så är några f
 *Obs*, i dagsläget rekommenderas den Karaf-baserade distributionen då det är den som är mest vältestad.
 
   * Apache Karaf
-    * Se beskrivning för [[AxelKarafManual Axel i Apache Karaf]] eller
-    * Använd den färdiga [[AxelKarafManual#Karaf-baserad_Axel-distribution Karaf-baserade distributionen]]
+    * Se beskrivning för [[Axel i Apache Karaf|AxelKarafManual]] eller
+    * Använd den färdiga [[Karaf-baserade distributionen|AxelKarafManual#Karaf-baserad-Axel-distribution]]
   * Apache Tomcat
-     * Att köra [[AxelTomcat Axel i Apache Tomcat]]
+     * Att köra [[Axel i Apache Tomcat|AxelTomcat]]
 
 ## Konfigurera
 
-Konfigurering av servern skiljer sig naturligtvis åt beroende på container, vilken [[AxelDeployment deploymentkonfiguration]] och vilka komponenter man använder men konfigurationsparametrar beskrivs generellt i detta [[AxelKonfiguration dokument]].
+Konfigurering av servern skiljer sig naturligtvis åt beroende på container, vilken [[deploymentkonfiguration|AxelDeployment]] och vilka komponenter man använder men konfigurationsparametrar beskrivs generellt i detta [[dokument|AxelKonfiguration]].
 
 Beskrivning av konfiguration för:
-  * [[AxelKarafManual#Konfigurera Karaf]]
-  * [[AxelTomcat#Konfigurera Tomcat]]
+  * [[Karaf|AxelKarafManual#Konfigurera]]
+  * [[Tomcat|AxelTomcat#Konfigurera]]
+  
