@@ -36,16 +36,16 @@ För RIV/SHS-kommunikation krävs ett annat certifikat ([[SITHS|http://www.inera
 Om man vill bygga Axel själv, eller inte har tillgång till de färdigbyggda paketeringarna,
 är det fritt fram att hämta källkoden från Git-repot:
 
-`
-# git clone https://code.google.com/p/inera-axel/
-`
+```
+\# git clone https://code.google.com/p/inera-axel/
+```
 
 ### Bygg
 
-`
-# cd inera-axel
-# mvn clean install
-`
+```
+\# cd inera-axel
+\# mvn clean install
+```
 
 
 Förutom att alla komponenter nu finns i det lokala maven-repot så är några färdiga, installerbara och körbara artefakter byggda.
@@ -64,7 +64,7 @@ Förutom att alla komponenter nu finns i det lokala maven-repot så är några f
 
   * Apache Karaf
     * Se beskrivning för [[Axel i Apache Karaf|AxelKarafManual]] eller
-    * Använd den färdiga [[Karaf-baserade distributionen|AxelKarafManual#Karaf-baserad-Axel-distribution]]
+    * Använd den färdiga [[Karaf-baserade distributionen|AxelKarafManual#karaf-baserad-axel-distribution]]
   * Apache Tomcat
      * Att köra [[Axel i Apache Tomcat|AxelTomcat]]
 
@@ -73,6 +73,6 @@ Förutom att alla komponenter nu finns i det lokala maven-repot så är några f
 Konfigurering av servern skiljer sig naturligtvis åt beroende på container, vilken [[deploymentkonfiguration|AxelDeployment]] och vilka komponenter man använder men konfigurationsparametrar beskrivs generellt i detta [[dokument|AxelKonfiguration]].
 
 Beskrivning av konfiguration för:
-  * [[Karaf|AxelKarafManual#Konfigurera]]
-  * [[Tomcat|AxelTomcat#Konfigurera]]
+  * [[Karaf|AxelKarafManual#konfigurera]]
+  * [[Tomcat|AxelTomcat#konfigurera]]
   
